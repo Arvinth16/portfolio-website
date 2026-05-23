@@ -1,353 +1,127 @@
-// ===== TYPING ANIMATION =====
-const typedPhrases = [
-    'Data Scientist',
-    'AI Engineer',
-    'ML Practitioner',
-    'NLP Engineer',
-    'Deep Learning Researcher',
-];
-
-
-let phraseIndex = 0;
-let charIndex = 0;
-let isDeleting = false;
-const typedTextEl = document.getElementById('typed-text');
-
-function typeEffect() {
-    const currentPhrase = typedPhrases[phraseIndex];
-
-    if (isDeleting) {
-        typedTextEl.textContent = currentPhrase.substring(0, charIndex - 1);
-        charIndex--;
-    } else {
-        typedTextEl.textContent = currentPhrase.substring(0, charIndex + 1);
-        charIndex++;
-    }
-
-    let typeSpeed = isDeleting ? 40 : 80;
-
-    if (!isDeleting && charIndex === currentPhrase.length) {
-        typeSpeed = 2000; // Pause at end
-        isDeleting = true;
-    } else if (isDeleting && charIndex === 0) {
-        isDeleting = false;
-        phraseIndex = (phraseIndex + 1) % typedPhrases.length;
-        typeSpeed = 400;
-    }
-
-    setTimeout(typeEffect, typeSpeed);
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-    typeEffect();
-});
-
-
-// ===== NAVBAR SCROLL EFFECT =====
+// ===== NAVBAR =====
 const navbar = document.getElementById('navbar');
-
-window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-        navbar.classList.add('scrolled');
-    } else {
-        navbar.classList.remove('scrolled');
-    }
-});
-
-
-// ===== MOBILE MENU TOGGLE =====
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
 
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
 navToggle.addEventListener('click', () => {
-    navToggle.classList.toggle('active');
-    navLinks.classList.toggle('open');
+  navLinks.classList.toggle('open');
+  navToggle.classList.toggle('active');
 });
 
-// Close menu when clicking a link
 navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-        navToggle.classList.remove('active');
-        navLinks.classList.remove('open');
-    });
+  link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.classList.remove('active');
+  });
 });
 
 
-// ===== ACTIVE SECTION HIGHLIGHTING =====
-const sections = document.querySelectorAll('section[id]');
+// ===== ATTENTION HEATMAP =====
+function buildHeatmap() {
+  const grid = document.getElementById('heatmap');
+  if (!grid) return;
 
-function highlightNav() {
-    const scrollY = window.scrollY + 100;
+  const rows = 8, cols = 12;
 
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop;
-        const sectionHeight = section.offsetHeight;
-        const sectionId = section.getAttribute('id');
-        const navLink = document.querySelector(`.nav-links a[href="#${sectionId}"]`);
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      // Simulate attention: diagonal + first/last token + soft random noise
+      const diagProx = 1 - Math.abs(r - (c * rows / cols)) / rows;
+      const firstTok = c === 0 ? 0.55 : 0;
+      const lastTok  = c === cols - 1 ? 0.35 : 0;
+      const noise    = Math.random() * 0.28;
 
-        if (navLink) {
-            if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-                navLink.classList.add('active');
-            } else {
-                navLink.classList.remove('active');
-            }
-        }
-    });
+      const v = Math.min(1, Math.max(0, diagProx * 0.68 + firstTok + lastTok + noise));
+
+      const cell = document.createElement('div');
+      cell.className = 'heatmap-cell';
+
+      // Indigo palette: near-black at 0, bright #818cf8 at 1
+      const ri = Math.round(20  + v * 110);
+      const gi = Math.round(20  + v * 100);
+      const bi = Math.round(40  + v * 215);
+      const a  = 0.15 + v * 0.85;
+
+      cell.style.cssText = `background:rgba(${ri},${gi},${bi},${a});opacity:${0.25 + v * 0.75}`;
+      grid.appendChild(cell);
+    }
+  }
 }
 
-window.addEventListener('scroll', highlightNav);
+buildHeatmap();
 
 
-// ===== SCROLL REVEAL ANIMATION =====
-const revealElements = document.querySelectorAll('.reveal');
+// ===== ANIMATED COUNTERS =====
+function animateCounter(el) {
+  const target = parseInt(el.dataset.target, 10);
+  const fmt    = el.dataset.format;
+  const dur    = 2000;
+  const t0     = performance.now();
 
-const revealObserver = new IntersectionObserver(
-    (entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-            }
-        });
-    },
-    { threshold: 0.1, rootMargin: '0px 0px -50px 0px' }
-);
+  function tick(now) {
+    const progress = Math.min((now - t0) / dur, 1);
+    const eased    = 1 - Math.pow(1 - progress, 4); // ease-out quart
+    const current  = Math.round(eased * target);
 
-revealElements.forEach(el => revealObserver.observe(el));
+    if (fmt === 'comma')   el.textContent = current.toLocaleString();
+    else if (fmt === 'percent') el.textContent = current + '%';
+    else el.textContent = current;
 
+    if (progress < 1) requestAnimationFrame(tick);
+  }
 
-// ===== SKILL BAR ANIMATION =====
-const skillBars = document.querySelectorAll('.skill-bar-fill');
-
-const skillObserver = new IntersectionObserver(
-    (entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const width = entry.target.getAttribute('data-width');
-                entry.target.style.width = width + '%';
-            }
-        });
-    },
-    { threshold: 0.3 }
-);
-
-skillBars.forEach(bar => skillObserver.observe(bar));
-
-
-// ===== CONTACT FORM (Self-hosted via Netlify Function) =====
-const contactForm = document.getElementById('contactForm');
-const submitBtn = document.getElementById('submitBtn');
-const btnText = document.getElementById('btnText');
-const formSuccess = document.getElementById('formSuccess');
-const formError = document.getElementById('formError');
-
-contactForm.addEventListener('submit', async (e) => {
-    e.preventDefault();
-
-    // Disable button and show loading
-    submitBtn.disabled = true;
-    btnText.textContent = 'Sending...';
-
-    // Hide previous feedback
-    formError.classList.remove('show');
-
-    const payload = {
-        name: document.getElementById('name').value,
-        email: document.getElementById('email').value,
-        message: document.getElementById('message').value
-    };
-
-    try {
-        const response = await fetch('/.netlify/functions/contact', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-        });
-
-        const data = await response.json();
-
-        if (response.ok) {
-            // Show success message, hide form
-            contactForm.style.display = 'none';
-            formSuccess.classList.add('show');
-        } else {
-            throw new Error(data.error || 'Form submission failed');
-        }
-    } catch (error) {
-        formError.textContent = error.message || 'Something went wrong. Please try again or email me directly.';
-        formError.classList.add('show');
-        submitBtn.disabled = false;
-        btnText.textContent = 'Send Message';
-    }
-});
-
-
-// ===== PARTICLES BACKGROUND =====
-const canvas = document.getElementById('particles-canvas');
-const ctx = canvas.getContext('2d');
-
-let particles = [];
-let mouseX = 0;
-let mouseY = 0;
-
-function resizeCanvas() {
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
+  requestAnimationFrame(tick);
 }
 
-window.addEventListener('resize', resizeCanvas);
-resizeCanvas();
-
-class Particle {
-    constructor() {
-        this.reset();
+const counterObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting && !e.target.dataset.counted) {
+      e.target.dataset.counted = '1';
+      animateCounter(e.target);
     }
+  });
+}, { threshold: 0.4 });
 
-    reset() {
-        this.x = Math.random() * canvas.width;
-        this.y = Math.random() * canvas.height;
-        this.size = Math.random() * 2 + 0.5;
-        this.speedX = (Math.random() - 0.5) * 0.4;
-        this.speedY = (Math.random() - 0.5) * 0.4;
-        this.opacity = Math.random() * 0.5 + 0.1;
+document.querySelectorAll('.stat-num').forEach(el => counterObs.observe(el));
+
+
+// ===== SHAP BAR ANIMATION =====
+const shapObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.querySelectorAll('.shap-bar-fill').forEach((bar, i) => {
+        setTimeout(() => bar.classList.add('animated'), i * 90);
+      });
+      shapObs.unobserve(e.target);
     }
+  });
+}, { threshold: 0.25 });
 
-    update() {
-        this.x += this.speedX;
-        this.y += this.speedY;
-
-        if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
-        if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
-    }
-
-    draw() {
-        ctx.beginPath();
-        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(100, 149, 237, ${this.opacity})`;
-        ctx.fill();
-    }
-}
-
-function initParticles() {
-    const count = Math.min(80, Math.floor((canvas.width * canvas.height) / 15000));
-    particles = [];
-    for (let i = 0; i < count; i++) {
-        particles.push(new Particle());
-    }
-}
-
-function drawConnections() {
-    for (let i = 0; i < particles.length; i++) {
-        for (let j = i + 1; j < particles.length; j++) {
-            const dx = particles[i].x - particles[j].x;
-            const dy = particles[i].y - particles[j].y;
-            const dist = Math.sqrt(dx * dx + dy * dy);
-
-            if (dist < 120) {
-                const opacity = (1 - dist / 120) * 0.15;
-                ctx.beginPath();
-                ctx.moveTo(particles[i].x, particles[i].y);
-                ctx.lineTo(particles[j].x, particles[j].y);
-                ctx.strokeStyle = `rgba(100, 149, 237, ${opacity})`;
-                ctx.lineWidth = 0.5;
-                ctx.stroke();
-            }
-        }
-    }
-}
-
-function animateParticles() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-    particles.forEach(p => {
-        p.update();
-        p.draw();
-    });
-
-    drawConnections();
-    requestAnimationFrame(animateParticles);
-}
-
-initParticles();
-animateParticles();
-
-window.addEventListener('resize', () => {
-    resizeCanvas();
-    initParticles();
-});
+const shapBars = document.getElementById('shapBars');
+if (shapBars) shapObs.observe(shapBars);
 
 
-// ===== SMOOTH SCROLL FOR ANCHOR LINKS =====
+// ===== SCROLL REVEAL =====
+const revealObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) e.target.classList.add('visible');
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+
+// ===== SMOOTH SCROLL =====
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }
-    });
+  anchor.addEventListener('click', function (e) {
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
 });
-
-
-// ===== OBFUSCATED CONTACT INFO (anti-scraping) =====
-// Email and phone are base64-encoded so bots can't harvest them from HTML source
-const _c = {
-    e: [97, 114, 118, 105, 110, 116, 104, 115, 114, 105, 110, 105, 118, 97, 115, 64, 103, 109, 97, 105, 108, 46, 99, 111, 109],
-    p: [43, 52, 52, 32, 48, 55, 51, 53, 50, 32, 54, 57, 52, 48, 57, 49],
-    pt: [43, 52, 52, 48, 55, 51, 53, 50, 54, 57, 52, 48, 57, 49]
-};
-
-function _d(arr) { return arr.map(c => String.fromCharCode(c)).join(''); }
-
-// Populate on page load (bots don't execute JS)
-document.addEventListener('DOMContentLoaded', () => {
-    const em = _d(_c.e);
-    const ph = _d(_c.p);
-    const pht = _d(_c.pt);
-
-    const emailLink = document.getElementById('email-link');
-    const emailDisplay = document.getElementById('email-display');
-    const phoneLink = document.getElementById('phone-link');
-    const phoneDisplay = document.getElementById('phone-display');
-    const footerEmail = document.getElementById('footer-email-link');
-
-    if (emailLink) {
-        emailLink.href = 'mai' + 'lto:' + em;
-        emailDisplay.textContent = em;
-    }
-    if (phoneLink) {
-        phoneLink.href = 'te' + 'l:' + pht;
-        phoneDisplay.textContent = ph;
-    }
-    if (footerEmail) {
-        footerEmail.href = 'mai' + 'lto:' + em;
-    }
-});
-
-
-// ===== RATE LIMITING (client-side) =====
-const RATE_LIMIT_KEY = 'cf_submissions';
-const RATE_LIMIT_MAX = 3;
-const RATE_LIMIT_WINDOW = 5 * 60 * 1000; // 5 minutes
-
-function checkRateLimit() {
-    const now = Date.now();
-    let submissions = JSON.parse(sessionStorage.getItem(RATE_LIMIT_KEY) || '[]');
-    submissions = submissions.filter(t => now - t < RATE_LIMIT_WINDOW);
-    if (submissions.length >= RATE_LIMIT_MAX) return false;
-    submissions.push(now);
-    sessionStorage.setItem(RATE_LIMIT_KEY, JSON.stringify(submissions));
-    return true;
-}
-
-// Patch the form submit to check rate limit first
-const originalSubmit = contactForm.onsubmit;
-const form = document.getElementById('contactForm');
-form.addEventListener('submit', (e) => {
-    if (!checkRateLimit()) {
-        e.preventDefault();
-        e.stopImmediatePropagation();
-        const err = document.getElementById('formError');
-        err.textContent = 'Too many messages. Please wait a few minutes before trying again.';
-        err.classList.add('show');
-    }
-}, true);
