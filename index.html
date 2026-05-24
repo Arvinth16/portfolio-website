@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arvinth Srinivasasekar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Viewport glow border (signature MoncyDev effect) -->
+    <div class="glow-border"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span class="loader-name">Arvinth.</span>
+            <div class="loader-bar">
+                <div class="loader-fill" id="loaderFill"></div>
+            </div>
+            <span class="loader-pct" id="loaderPct">0%</span>
+        </div>
+    </div>
+
+    <!-- Nav -->
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-logo">A<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#stack">Stack</a></li>
+            <li><a href="#career">Career</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire
+            Me</button>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-eyebrow">Available · London &amp; Europe · Spring 2026</div>
+        <h1 class="hero-name">Arvinth<br><span>Srinivasasekar</span></h1>
+        <p class="hero-role">Data Scientist &amp; ML Engineer</p>
+        <p class="hero-sub">MS Data Science · King's College London<br>Building intelligent systems that turn data into
+            decisions.</p>
+        <div class="hero-ctas">
+            <a href="#projects" class="btn-primary">View Work</a>
+            <a href="#contact" class="btn-ghost">Contact Me</a>
+        </div>
+        <div class="hero-stats-row">
+            <div class="hero-stat"><span>5+</span>
+                <p>Projects</p>
+            </div>
+            <div class="hero-stat"><span>95%</span>
+                <p>Best Accuracy</p>
+            </div>
+            <div class="hero-stat"><span>4</span>
+                <p>Certifications</p>
+            </div>
+            <div class="hero-stat"><span>3</span>
+                <p>Languages</p>
+            </div>
+        </div>
+        <div class="scroll-hint">Scroll ↓</div>
+    </section>
+
+    <!-- ===== ABOUT / WHAT I DO ===== -->
+    <section class="about" id="about">
+        <div class="section-label">// about me</div>
+        <div class="about-grid">
+            <div class="about-left">
+                <h2>What I Do</h2>
+                <p>I transform raw data into actionable intelligence. From building end-to-end ML pipelines and
+                    deploying real-time AI systems to crafting LLM-powered tools — I work across the full data science
+                    stack.</p>
+                <p>Currently pursuing my MSc Data Science at King's College London, I've delivered projects spanning
+                    healthcare AI, renewable energy forecasting, cybersecurity, and human-computer interaction.</p>
+                <div class="about-tags">
+                    <span>Data Science</span>
+                    <span>ML Engineering</span>
+                    <span>NLP / LLMs</span>
+                    <span>Computer Vision</span>
+                    <span>Python</span>
+                    <span>SQL</span>
+                </div>
+            </div>
+            <div class="about-right">
+                <div class="about-card">
+                    <div class="about-card-row">
+                        <div class="about-card-item">
+                            <div class="about-card-icon">🎓</div>
+                            <h4>Education</h4>
+                            <p>MSc Data Science, King's College London<br>BSc Computer Science</p>
+                        </div>
+                        <div class="about-card-item">
+                            <div class="about-card-icon">📍</div>
+                            <h4>Location</h4>
+                            <p>London, United Kingdom</p>
+                        </div>
+                    </div>
+                    <div class="about-card-row">
+                        <div class="about-card-item">
+                            <div class="about-card-icon">💼</div>
+                            <h4>Experience</h4>
+                            <p>2+ years in Data Science &amp; AI research</p>
+                        </div>
+                        <div class="about-card-item">
+                            <div class="about-card-icon">🚀</div>
+                            <h4>Goal</h4>
+                            <p>Graduate Data Scientist role, Spring 2026</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TECH STACK ===== -->
+    <section class="stack" id="stack">
+        <div class="section-label">// tech stack</div>
+        <h2>Technologies I Use</h2>
+        <div class="stack-grid">
+            <div class="stack-item" data-tip="Python">🐍<span>Python</span></div>
+            <div class="stack-item" data-tip="PyTorch">🔥<span>PyTorch</span></div>
+            <div class="stack-item" data-tip="TensorFlow">🧠<span>TensorFlow</span></div>
+            <div class="stack-item" data-tip="Scikit-Learn">📊<span>Scikit-Learn</span></div>
+            <div class="stack-item" data-tip="SQL">🗄️<span>SQL</span></div>
+            <div class="stack-item" data-tip="Pandas">🐼<span>Pandas</span></div>
+            <div class="stack-item" data-tip="NumPy">🔢<span>NumPy</span></div>
+            <div class="stack-item" data-tip="OpenAI">🤖<span>OpenAI API</span></div>
+            <div class="stack-item" data-tip="Hugging Face">🤗<span>HuggingFace</span></div>
+            <div class="stack-item" data-tip="FastAPI">⚡<span>FastAPI</span></div>
+            <div class="stack-item" data-tip="Docker">🐳<span>Docker</span></div>
+            <div class="stack-item" data-tip="AWS">☁️<span>AWS</span></div>
+            <div class="stack-item" data-tip="Git">🌿<span>Git</span></div>
+            <div class="stack-item" data-tip="Power BI">📈<span>Power BI</span></div>
+            <div class="stack-item" data-tip="Tableau">📉<span>Tableau</span></div>
+            <div class="stack-item" data-tip="OpenCV">👁️<span>OpenCV</span></div>
+        </div>
+    </section>
+
+    <!-- ===== CAREER TIMELINE ===== -->
+    <section class="career" id="career">
+        <div class="section-label">// career</div>
+        <h2>Journey So Far</h2>
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">2024 – Present</span>
+                    <h3>MSc Data Science</h3>
+                    <p class="timeline-company">King's College London</p>
+                    <p>Advanced coursework in Machine Learning, NLP, Statistical Modelling, and Big Data. Dissertation
+                        focused on LLM-powered cybersecurity threat detection.</p>
+                    <div class="timeline-tags"><span>Python</span><span>ML</span><span>NLP</span><span>LLMs</span></div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">2023 – 2024</span>
+                    <h3>Data Science Research</h3>
+                    <p class="timeline-company">Independent Projects &amp; Coursework</p>
+                    <p>Built and published ML models for diabetes risk assessment, solar power forecasting, and
+                        gesture-based system control. Achieved up to 95% model accuracy.</p>
+                    <div class="timeline-tags"><span>PyTorch</span><span>CNN</span><span>XGBoost</span><span>LSTM</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">2020 – 2023</span>
+                    <h3>BSc Computer Science</h3>
+                    <p class="timeline-company">University (India)</p>
+                    <p>Graduated with First Class honours. Specialised in software engineering, algorithms, and data
+                        structures. Final year project in computer vision.</p>
+                    <div class="timeline-tags"><span>Java</span><span>C++</span><span>Python</span><span>OpenCV</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">2022</span>
+                    <h3>Data Analyst Intern</h3>
+                    <p class="timeline-company">Tech Company, India</p>
+                    <p>Analysed large datasets using SQL and Python. Built dashboards in Power BI for business
+                        intelligence reporting. Automated reporting pipelines saving 6 hours/week.</p>
+                    <div class="timeline-tags"><span>SQL</span><span>Python</span><span>Power BI</span></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+        <div class="section-label">// selected work</div>
+        <h2>Projects</h2>
+        <div class="projects-grid">
+
+            <div class="project-card featured">
+                <div class="project-number">01</div>
+                <div class="project-meta">
+                    <span class="project-tag">Healthcare AI</span>
+                    <span class="project-tag">Deep Learning</span>
+                </div>
+                <h3>Diabetes Risk Assessment System</h3>
+                <p>End-to-end ML pipeline for early-stage diabetes prediction using CNN and ensemble methods. 95%
+                    accuracy on clinical datasets. Deployed via FastAPI with real-time user interface.</p>
+                <div class="project-stack">Python · PyTorch · CNN · FastAPI · Docker</div>
+                <a href="https://github.com/Arvinth16/diabetes-risk-assessment" target="_blank"
+                    class="project-link">View Project →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">02</div>
+                <div class="project-meta">
+                    <span class="project-tag">LLM</span>
+                    <span class="project-tag">Cybersecurity</span>
+                </div>
+                <h3>Cyberattack Detection with LLMs</h3>
+                <p>LLM-powered cybersecurity system for real-time network threat detection. Fine-tuned transformer
+                    models on network traffic logs. Reduced false positive rate by 30%.</p>
+                <div class="project-stack">Python · Transformers · BERT · OpenAI API · Pandas</div>
+                <a href="https://github.com/Arvinth16/cyberattack-detection-llm" target="_blank"
+                    class="project-link">View Project →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">03</div>
+                <div class="project-meta">
+                    <span class="project-tag">Renewable Energy</span>
+                    <span class="project-tag">Forecasting</span>
+                </div>
+                <h3>Solar Power Forecasting</h3>
+                <p>Hybrid ML forecasting model (LSTM + XGBoost ensemble) for solar energy output prediction. 92% RMSE
+                    improvement over baseline. Used for grid optimisation decisions.</p>
+                <div class="project-stack">Python · LSTM · XGBoost · Scikit-learn · Matplotlib</div>
+                <a href="https://github.com/Arvinth16/solar-power-forecasting" target="_blank" class="project-link">View
+                    Project →</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-number">04</div>
+                <div class="project-meta">
+                    <span class="project-tag">Computer Vision</span>
+                    <span class="project-tag">HCI</span>
+                </div>
+                <h3>Gesture &amp; Voice Control System</h3>
+                <p>Real-time hands-free computer control using hand gesture recognition and voice commands. Achieved 89%
+                    gesture recognition accuracy at 30fps. Built for accessibility use cases.</p>
+                <div class="project-stack">Python · MediaPipe · OpenCV · SpeechRecognition · PyAutoGUI</div>
+                <a href="https://github.com/Arvinth16/gesture-voice-control-system" target="_blank"
+                    class="project-link">View Project →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="certs" id="certs">
+        <div class="section-label">// certifications</div>
+        <h2>Credentials</h2>
+        <div class="certs-grid">
+            <div class="cert-card">
+                <div class="cert-icon">☁️</div>
+                <h4>AWS Certified Cloud Practitioner</h4>
+                <p>Amazon Web Services</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">📊</div>
+                <h4>Google Data Analytics</h4>
+                <p>Google</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">🧠</div>
+                <h4>Deep Learning Specialization</h4>
+                <p>DeepLearning.AI</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">🤖</div>
+                <h4>Machine Learning with Python</h4>
+                <p>IBM / Coursera</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="section-label">// contact</div>
+        <h2>Let's Work Together</h2>
+        <p class="contact-sub">I'm actively looking for a Graduate Data Scientist role starting Spring 2026.<br>Open to
+            full-time, internship, or collaborative opportunities.</p>
+        <div class="contact-details">
+            <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="#" id="contactEmail" class="contact-value">Click to reveal</a>
+            </div>
+            <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">London, United Kingdom</span>
+            </div>
+            <div class="contact-item">
+                <span class="contact-label">LinkedIn</span>
+                <a href="https://linkedin.com/in/arvinthsrinivas" target="_blank"
+                    class="contact-value">@arvinthsrinivas</a>
+            </div>
+            <div class="contact-item">
+                <span class="contact-label">GitHub</span>
+                <a href="https://github.com/Arvinth16" target="_blank" class="contact-value">@Arvinth16</a>
+            </div>
+        </div>
+        <a href="#" id="emailBtn" class="btn-primary big">Send me an Email</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <span>© 2026 Arvinth Srinivasasekar</span>
+        <span>Turning data into decisions, one model at a time.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
