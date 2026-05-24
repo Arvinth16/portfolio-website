@@ -7,7 +7,7 @@ export default function Footer() {
         borderColor: "var(--color-border)",
       }}
     >
-      <div className="max-w-[1100px] mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <div className="max-w-[860px] mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-3">
         <span
           className="font-mono text-[0.75rem]"
           style={{ color: "var(--color-t4)" }}

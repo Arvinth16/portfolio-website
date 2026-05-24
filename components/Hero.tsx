@@ -26,7 +26,7 @@ export default function Hero() {
         }}
       />
 
-      <div className="max-w-[1100px] mx-auto px-6 w-full grid md:grid-cols-[1fr_0.85fr] gap-16 items-center py-16">
+      <div className="max-w-[860px] mx-auto px-6 w-full grid md:grid-cols-2 gap-12 items-center py-16">
         {/* Left */}
         <div className="min-w-0">
           {/* Badge */}

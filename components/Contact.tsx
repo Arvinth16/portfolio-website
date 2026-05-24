@@ -43,7 +43,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="py-24" style={{ background: "var(--color-bg-1)" }}>
-      <div className="max-w-[1100px] mx-auto px-6">
+      <div className="max-w-[860px] mx-auto px-6">
         <div className="mb-12">
           <h2
             className="font-heading font-bold leading-[1.08] tracking-[-1.5px]"
