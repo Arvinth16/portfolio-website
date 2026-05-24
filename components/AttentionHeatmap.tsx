@@ -38,7 +38,7 @@ export default function AttentionHeatmap() {
   }
 
   return (
-    <div className="relative">
+    <div className="relative w-full">
       {/* Ambient glow */}
       <div
         className="absolute inset-0 pointer-events-none"

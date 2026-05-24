@@ -28,7 +28,7 @@ export default function Hero() {
 
       <div className="max-w-[1100px] mx-auto px-6 w-full grid md:grid-cols-2 gap-20 items-center py-16">
         {/* Left */}
-        <div>
+        <div className="min-w-0">
           {/* Badge */}
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -175,7 +175,7 @@ export default function Hero() {
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.3, duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
-          className="relative"
+          className="relative min-w-0 overflow-hidden"
         >
           {/* Amber ambient glow */}
           <div
