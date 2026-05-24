@@ -60,14 +60,6 @@ export default function Navbar() {
               </li>
             ))}
             <li>
-              <a
-                href="mailto:arvinthsrinivas@gmail.com"
-                className="text-sm font-medium font-mono text-[var(--color-accent)] hover:text-[var(--color-accent-2)] transition-colors"
-              >
-                arvinthsrinivas@gmail.com
-              </a>
-            </li>
-            <li>
               <button
                 onClick={() => scrollTo("#contact")}
                 className="text-sm font-medium text-[var(--color-t2)] px-4 py-1.5 rounded-lg border border-[var(--color-border)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] hover:bg-[var(--color-accent-d)] transition-all"
@@ -84,24 +76,9 @@ export default function Navbar() {
             aria-label="Toggle menu"
             aria-expanded={mobileOpen}
           >
-            <span
-              className={[
-                "block w-5 h-px bg-[var(--color-t2)] transition-all duration-300 origin-center",
-                mobileOpen ? "rotate-45 translate-y-[7px]" : "",
-              ].join(" ")}
-            />
-            <span
-              className={[
-                "block w-5 h-px bg-[var(--color-t2)] transition-all duration-300",
-                mobileOpen ? "opacity-0" : "",
-              ].join(" ")}
-            />
-            <span
-              className={[
-                "block w-5 h-px bg-[var(--color-t2)] transition-all duration-300 origin-center",
-                mobileOpen ? "-rotate-45 -translate-y-[7px]" : "",
-              ].join(" ")}
-            />
+            <span className={["block w-5 h-px bg-[var(--color-t2)] transition-all duration-300 origin-center", mobileOpen ? "rotate-45 translate-y-[7px]" : ""].join(" ")} />
+            <span className={["block w-5 h-px bg-[var(--color-t2)] transition-all duration-300", mobileOpen ? "opacity-0" : ""].join(" ")} />
+            <span className={["block w-5 h-px bg-[var(--color-t2)] transition-all duration-300 origin-center", mobileOpen ? "-rotate-45 -translate-y-[7px]" : ""].join(" ")} />
           </button>
         </div>
       </motion.nav>
@@ -127,7 +104,7 @@ export default function Navbar() {
             ))}
             <a
               href="mailto:arvinthsrinivas@gmail.com"
-              className="text-left font-mono text-[0.8rem] transition-colors"
+              className="font-mono text-[0.8rem]"
               style={{ color: "var(--color-accent)" }}
               onClick={() => setMobileOpen(false)}
             >

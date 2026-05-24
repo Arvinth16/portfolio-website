@@ -21,24 +21,20 @@ export default function Hero() {
         style={{
           backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50Z' fill='none' stroke='rgba(245,158,11,0.04)' stroke-width='1'/%3E%3Cpath d='M28 100L0 84L0 50L28 34L56 50L56 84Z' fill='none' stroke='rgba(245,158,11,0.04)' stroke-width='1'/%3E%3C/svg%3E")`,
           backgroundSize: "56px 100px",
-          maskImage: "radial-gradient(ellipse 90% 80% at 65% 40%, black 20%, transparent 100%)",
-          WebkitMaskImage: "radial-gradient(ellipse 90% 80% at 65% 40%, black 20%, transparent 100%)",
+          maskImage: "radial-gradient(ellipse 80% 70% at 60% 40%, black 20%, transparent 100%)",
+          WebkitMaskImage: "radial-gradient(ellipse 80% 70% at 60% 40%, black 20%, transparent 100%)",
         }}
       />
 
-      {/* Asymmetric grid — 1fr text | 1.45fr heatmap */}
-      <div
-        className="max-w-[1200px] mx-auto px-6 w-full grid items-center py-20"
-        style={{ gridTemplateColumns: "1fr 1.45fr", gap: "0" }}
-      >
-        {/* Left — text, pulled forward */}
-        <div className="relative z-10 pr-10">
-          {/* Badge — availability + status */}
+      <div className="max-w-[1100px] mx-auto px-6 w-full grid md:grid-cols-2 gap-20 items-center py-16">
+        {/* Left */}
+        <div>
+          {/* Badge */}
           <motion.div
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ ...SPRING, delay: 0 }}
-            className="inline-flex items-center gap-3 px-4 py-2 rounded-full border mb-8"
+            className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border mb-7"
             style={{
               border: "1px solid rgba(245,158,11,0.22)",
               background: "rgba(245,158,11,0.05)",
@@ -58,7 +54,7 @@ export default function Hero() {
             </span>
             <span style={{ width: "1px", height: "12px", background: "var(--color-border)", flexShrink: 0 }} />
             <span className="font-mono text-[0.7rem] font-medium" style={{ color: "var(--color-accent)" }}>
-              Available June 2026
+              Available Sept 2026
             </span>
           </motion.div>
 
@@ -67,11 +63,9 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ ...SPRING, delay: 0.08 }}
-            className="font-heading font-bold mb-5"
+            className="font-heading font-bold leading-[1.04] tracking-[-2.5px] mb-5"
             style={{
-              fontSize: "clamp(3.2rem, 5.5vw, 5rem)",
-              letterSpacing: "-3px",
-              lineHeight: "0.95",
+              fontSize: "clamp(2.8rem, 5vw, 4.2rem)",
               color: "var(--color-t1)",
             }}
           >
@@ -79,18 +73,18 @@ export default function Hero() {
             Srinivasa<span style={{ color: "var(--color-accent)" }}>sekar</span>
           </motion.h1>
 
-          {/* Accent line */}
+          {/* Accent rule */}
           <motion.div
             initial={{ opacity: 0, scaleX: 0 }}
             animate={{ opacity: 1, scaleX: 1 }}
-            transition={{ ...SPRING, delay: 0.14 }}
+            transition={{ ...SPRING, delay: 0.13 }}
             style={{
-              width: "36px",
+              width: "32px",
               height: "2px",
               background: "var(--color-accent)",
-              marginBottom: "20px",
+              marginBottom: "18px",
               transformOrigin: "left",
-              opacity: 0.7,
+              opacity: 0.65,
             }}
           />
 
@@ -98,32 +92,32 @@ export default function Hero() {
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ ...SPRING, delay: 0.18 }}
+            transition={{ ...SPRING, delay: 0.16 }}
             className="text-[1.05rem] mb-3 max-w-[460px] leading-relaxed"
             style={{ color: "var(--color-t2)" }}
           >
             I build ML systems that ship to production, not just notebooks.
           </motion.p>
 
-          {/* Research summary — replaces SaaS metric grid */}
+          {/* Research summary */}
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ ...SPRING, delay: 0.26 }}
-            className="mb-9 py-3 px-4 rounded-lg"
+            transition={{ ...SPRING, delay: 0.24 }}
+            className="mb-8 py-3 px-4 rounded-lg"
             style={{
               background: "rgba(245,158,11,0.04)",
               border: "1px solid rgba(245,158,11,0.12)",
             }}
           >
-            <p className="font-mono text-[0.7rem] mb-1.5 uppercase tracking-widest" style={{ color: "var(--color-t3)" }}>
+            <p className="font-mono text-[0.65rem] mb-1 uppercase tracking-widest" style={{ color: "var(--color-t3)" }}>
               Dissertation research
             </p>
-            <p className="font-mono text-[0.78rem] leading-[1.6]" style={{ color: "var(--color-t2)" }}>
+            <p className="font-mono text-[0.76rem] leading-[1.6]" style={{ color: "var(--color-t2)" }}>
               DistilBERT fine-tuned on{" "}
-              <span style={{ color: "var(--color-accent)" }}>720,927</span> IoT flows
-              {" "}across <span style={{ color: "var(--color-accent)" }}>34</span> attack classes
-              {" "}&mdash; <span style={{ color: "var(--color-accent)" }}>81.97%</span> accuracy,{" "}
+              <span style={{ color: "var(--color-accent)" }}>720,927</span> IoT flows across{" "}
+              <span style={{ color: "var(--color-accent)" }}>34</span> attack classes &mdash;{" "}
+              <span style={{ color: "var(--color-accent)" }}>81.97%</span> accuracy,{" "}
               <span style={{ color: "var(--color-accent)" }}>92%</span> real-time recognition.
             </p>
           </motion.div>
@@ -132,7 +126,7 @@ export default function Hero() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ ...SPRING, delay: 0.34 }}
+            transition={{ ...SPRING, delay: 0.32 }}
             className="flex flex-wrap gap-3"
           >
             <a
@@ -176,18 +170,18 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* Right — heatmap oversized, bleeding past container */}
+        {/* Right — heatmap */}
         <motion.div
-          initial={{ opacity: 0, x: 40 }}
+          initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ delay: 0.32, duration: 1.0, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
-          className="relative -mr-6"
+          transition={{ delay: 0.3, duration: 0.8, ease: [0.16, 1, 0.3, 1] as [number, number, number, number] }}
+          className="relative"
         >
           {/* Amber ambient glow */}
           <div
             className="absolute inset-0 -z-10 pointer-events-none"
             style={{
-              background: "radial-gradient(ellipse 70% 60% at 55% 50%, rgba(245,158,11,0.1), transparent 70%)",
+              background: "radial-gradient(ellipse 80% 70% at 50% 50%, rgba(245,158,11,0.09), transparent 70%)",
             }}
           />
           <AttentionHeatmap />
