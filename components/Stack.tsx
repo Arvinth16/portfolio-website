@@ -53,7 +53,7 @@ export default function Stack() {
 
   return (
     <section id="stack" className="py-24" style={{ background: "var(--color-bg-1)" }}>
-      <div className="max-w-[1100px] mx-auto px-6">
+      <div className="max-w-[960px] mx-auto px-6">
         <div className="mb-14">
           <span
             className="block font-mono text-[0.7rem] uppercase tracking-[0.12em] mb-3"

@@ -58,7 +58,7 @@ export default function About() {
       className="py-24"
       style={{ background: "var(--color-bg)" }}
     >
-      <div className="max-w-[1100px] mx-auto px-6">
+      <div className="max-w-[960px] mx-auto px-6">
         <div className="mb-14">
           <span
             className="block font-mono text-[0.7rem] uppercase tracking-[0.12em] mb-3"
@@ -78,7 +78,7 @@ export default function About() {
         </div>
 
         {/* Timeline */}
-        <div ref={ref} className="relative flex flex-col mb-14 max-w-[880px]">
+        <div ref={ref} className="relative flex flex-col mb-14">
           {/* Vertical line — desktop only */}
           <div
             className="absolute left-[116px] top-3 bottom-3 w-px hidden md:block"

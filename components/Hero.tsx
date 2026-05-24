@@ -26,7 +26,7 @@ export default function Hero() {
         }}
       />
 
-      <div className="max-w-[1100px] mx-auto px-6 w-full grid md:grid-cols-2 gap-20 items-center py-16">
+      <div className="max-w-[960px] mx-auto px-6 w-full grid md:grid-cols-2 gap-16 items-center py-16">
         {/* Left */}
         <div className="min-w-0">
           {/* Badge */}
@@ -65,7 +65,7 @@ export default function Hero() {
             transition={{ ...SPRING, delay: 0.08 }}
             className="font-heading font-bold leading-[1.04] tracking-[-2.5px] mb-5"
             style={{
-              fontSize: "clamp(2.8rem, 5vw, 4.2rem)",
+              fontSize: "clamp(2.6rem, 4.5vw, 4rem)",
               color: "var(--color-t1)",
             }}
           >

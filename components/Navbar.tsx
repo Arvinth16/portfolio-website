@@ -38,7 +38,7 @@ export default function Navbar() {
             : "py-5",
         ].join(" ")}
       >
-        <div className="max-w-[1100px] mx-auto px-6 flex items-center justify-between">
+        <div className="max-w-[960px] mx-auto px-6 flex items-center justify-between">
           <button
             onClick={() => scrollTo("#hero")}
             className="font-mono text-[0.9rem] font-medium text-[var(--color-t2)] hover:text-[var(--color-t1)] transition-colors"

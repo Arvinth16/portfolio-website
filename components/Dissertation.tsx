@@ -66,7 +66,7 @@ export default function Dissertation() {
         }}
       />
 
-      <div className="relative max-w-[1100px] mx-auto px-6">
+      <div className="relative max-w-[960px] mx-auto px-6">
         {/* Section header — different treatment from Projects */}
         <div className="mb-12 flex items-end justify-between flex-wrap gap-4">
           <div>
