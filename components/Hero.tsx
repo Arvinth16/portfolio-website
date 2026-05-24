@@ -26,7 +26,7 @@ export default function Hero() {
         }}
       />
 
-      <div className="max-w-[960px] mx-auto px-6 w-full grid md:grid-cols-2 gap-16 items-center py-16">
+      <div className="max-w-[1100px] mx-auto px-6 w-full grid md:grid-cols-[1fr_0.85fr] gap-16 items-center py-16">
         {/* Left */}
         <div className="min-w-0">
           {/* Badge */}
@@ -99,27 +99,41 @@ export default function Hero() {
             I build ML systems that ship to production, not just notebooks.
           </motion.p>
 
-          {/* Research summary */}
+          {/* Stat grid */}
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ ...SPRING, delay: 0.24 }}
-            className="mb-8 py-3 px-4 rounded-lg"
-            style={{
-              background: "rgba(245,158,11,0.04)",
-              border: "1px solid rgba(245,158,11,0.12)",
-            }}
+            className="grid grid-cols-2 gap-3 mb-8"
           >
-            <p className="font-mono text-[0.65rem] mb-1 uppercase tracking-widest" style={{ color: "var(--color-t3)" }}>
-              Dissertation research
-            </p>
-            <p className="font-mono text-[0.76rem] leading-[1.6]" style={{ color: "var(--color-t2)" }}>
-              DistilBERT fine-tuned on{" "}
-              <span style={{ color: "var(--color-accent)" }}>720,927</span> IoT flows across{" "}
-              <span style={{ color: "var(--color-accent)" }}>34</span> attack classes &mdash;{" "}
-              <span style={{ color: "var(--color-accent)" }}>81.97%</span> accuracy,{" "}
-              <span style={{ color: "var(--color-accent)" }}>92%</span> real-time recognition.
-            </p>
+            {[
+              { val: "720K+", label: "IoT flows trained" },
+              { val: "34", label: "Attack classes" },
+              { val: "81.97%", label: "Classifier accuracy" },
+              { val: "92%", label: "Real-time recognition" },
+            ].map(({ val, label }) => (
+              <div
+                key={label}
+                className="py-3 px-4 rounded-lg"
+                style={{
+                  background: "rgba(245,158,11,0.04)",
+                  border: "1px solid rgba(245,158,11,0.12)",
+                }}
+              >
+                <div
+                  className="font-heading font-bold text-[1.6rem] leading-none mb-1"
+                  style={{ color: "var(--color-accent)" }}
+                >
+                  {val}
+                </div>
+                <div
+                  className="font-mono text-[0.65rem] uppercase tracking-widest"
+                  style={{ color: "var(--color-t3)" }}
+                >
+                  {label}
+                </div>
+              </div>
+            ))}
           </motion.div>
 
           {/* CTAs */}

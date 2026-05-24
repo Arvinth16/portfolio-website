@@ -300,7 +300,7 @@ function ProjectCard({ project }: { project: Project }) {
 export default function Projects() {
   return (
     <section id="work" className="py-24" style={{ background: "var(--color-bg)" }}>
-      <div className="max-w-[960px] mx-auto px-6">
+      <div className="max-w-[1100px] mx-auto px-6">
         <div className="mb-14">
           <h2
             className="font-heading font-bold leading-[1.08] tracking-[-1.5px]"
