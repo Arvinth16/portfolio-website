@@ -34,7 +34,7 @@ export default function Navbar() {
         className={[
           "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
           scrolled
-            ? "bg-[rgba(3,3,5,0.92)] backdrop-blur-xl border-b border-[var(--color-border)] py-3"
+            ? "bg-[rgba(8,12,20,0.92)] backdrop-blur-xl border-b border-[var(--color-border)] py-3"
             : "py-5",
         ].join(" ")}
       >
@@ -44,7 +44,7 @@ export default function Navbar() {
             className="font-mono text-[0.9rem] font-medium text-[var(--color-t2)] hover:text-[var(--color-t1)] transition-colors"
             aria-label="Back to top"
           >
-            arvinth<span className="text-[var(--color-accent)]">.</span>
+            arvinth<span style={{ color: "var(--color-accent)" }}>.</span>
           </button>
 
           {/* Desktop nav */}
@@ -59,6 +59,14 @@ export default function Navbar() {
                 </button>
               </li>
             ))}
+            <li>
+              <a
+                href="mailto:arvinthsrinivas@gmail.com"
+                className="text-sm font-medium font-mono text-[var(--color-accent)] hover:text-[var(--color-accent-2)] transition-colors"
+              >
+                arvinthsrinivas@gmail.com
+              </a>
+            </li>
             <li>
               <button
                 onClick={() => scrollTo("#contact")}
@@ -106,19 +114,25 @@ export default function Navbar() {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed inset-y-0 right-0 w-64 z-[100] bg-[rgba(3,3,5,0.98)] backdrop-blur-2xl border-l border-[var(--color-border)] flex flex-col justify-center gap-7 px-10"
+            className="fixed inset-y-0 right-0 w-64 z-[100] bg-[rgba(8,12,20,0.98)] backdrop-blur-2xl border-l border-[var(--color-border)] flex flex-col justify-center gap-7 px-10"
           >
-            {[...links, { label: "Get in touch", href: "#contact" }].map(
-              (link) => (
-                <button
-                  key={link.label}
-                  onClick={() => scrollTo(link.href)}
-                  className="text-left text-[var(--color-t2)] text-base font-medium hover:text-[var(--color-t1)] transition-colors"
-                >
-                  {link.label}
-                </button>
-              )
-            )}
+            {[...links, { label: "Get in touch", href: "#contact" }].map((link) => (
+              <button
+                key={link.label}
+                onClick={() => scrollTo(link.href)}
+                className="text-left text-[var(--color-t2)] text-base font-medium hover:text-[var(--color-t1)] transition-colors"
+              >
+                {link.label}
+              </button>
+            ))}
+            <a
+              href="mailto:arvinthsrinivas@gmail.com"
+              className="text-left font-mono text-[0.8rem] transition-colors"
+              style={{ color: "var(--color-accent)" }}
+              onClick={() => setMobileOpen(false)}
+            >
+              arvinthsrinivas@gmail.com
+            </a>
           </motion.div>
         )}
       </AnimatePresence>

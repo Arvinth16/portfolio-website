@@ -9,17 +9,7 @@ const contactLinks = [
     value: "arvinthsrinivas@gmail.com",
     href: "mailto:arvinthsrinivas@gmail.com",
     icon: (
-      <svg
-        width="18"
-        height="18"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
         <polyline points="22,6 12,13 2,6" />
       </svg>
@@ -52,19 +42,9 @@ export default function Contact() {
   const inView = useInView(ref, { once: true, margin: "-10%" });
 
   return (
-    <section
-      id="contact"
-      className="py-24"
-      style={{ background: "var(--color-bg-1)" }}
-    >
+    <section id="contact" className="py-24" style={{ background: "var(--color-bg-1)" }}>
       <div className="max-w-[1100px] mx-auto px-6">
         <div className="mb-12">
-          <span
-            className="block font-mono text-[0.7rem] uppercase tracking-[0.12em] mb-3"
-            style={{ color: "var(--color-accent)" }}
-          >
-            Contact
-          </span>
           <h2
             className="font-heading font-bold leading-[1.08] tracking-[-1.5px]"
             style={{
@@ -76,10 +56,7 @@ export default function Contact() {
           </h2>
         </div>
 
-        <div
-          ref={ref}
-          className="grid md:grid-cols-2 gap-16 items-start"
-        >
+        <div ref={ref} className="grid md:grid-cols-2 gap-16 items-start">
           {/* Left */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
@@ -90,9 +67,24 @@ export default function Contact() {
               className="text-[1rem] mb-8 max-w-[440px] leading-[1.75]"
               style={{ color: "var(--color-t2)" }}
             >
-              Looking for London-based AI/ML/Data roles starting mid-2026. If
-              you have a role or want to connect, reach out directly.
+              Looking for London-based AI/ML/Data roles starting mid-2026. If you have a role or want to connect, reach out directly.
             </p>
+
+            {/* Prominent email CTA — above the link list */}
+            <a
+              href="mailto:arvinthsrinivas@gmail.com"
+              className="inline-flex items-center gap-3 px-6 py-3.5 rounded-xl font-heading font-semibold text-[0.9rem] mb-6 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_8px_28px_rgba(245,158,11,0.25)]"
+              style={{
+                background: "var(--color-accent)",
+                color: "#000",
+              }}
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              arvinthsrinivas@gmail.com
+            </a>
 
             <div className="flex flex-col gap-2.5">
               {contactLinks.map(({ title, value, href, icon }) => (
@@ -110,24 +102,18 @@ export default function Contact() {
                   <div
                     className="w-9 h-9 rounded-lg flex items-center justify-center flex-shrink-0 border"
                     style={{
-                      background: "rgba(99,102,241,0.1)",
-                      border: "1px solid rgba(99,102,241,0.2)",
+                      background: "rgba(245,158,11,0.08)",
+                      border: "1px solid rgba(245,158,11,0.18)",
                       color: "var(--color-accent)",
                     }}
                   >
                     {icon}
                   </div>
                   <div>
-                    <p
-                      className="text-[0.8rem] font-semibold mb-0.5"
-                      style={{ color: "var(--color-t1)" }}
-                    >
+                    <p className="text-[0.8rem] font-semibold mb-0.5" style={{ color: "var(--color-t1)" }}>
                       {title}
                     </p>
-                    <p
-                      className="font-mono text-[0.75rem]"
-                      style={{ color: "var(--color-t3)" }}
-                    >
+                    <p className="font-mono text-[0.75rem]" style={{ color: "var(--color-t3)" }}>
                       {value}
                     </p>
                   </div>
@@ -136,7 +122,7 @@ export default function Contact() {
             </div>
           </motion.div>
 
-          {/* Visa card */}
+          {/* Visa card — amber-tinted */}
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -145,30 +131,28 @@ export default function Contact() {
             <div
               className="relative rounded-[var(--radius-lg)] p-8 overflow-hidden border"
               style={{
-                background: "linear-gradient(135deg, #0d0f1e 0%, #15123a 100%)",
-                border: "1px solid rgba(99,102,241,0.3)",
+                background: "linear-gradient(135deg, #0C0902 0%, #1A1000 100%)",
+                border: "1px solid rgba(245,158,11,0.35)",
               }}
             >
               {/* Glow orbs */}
               <div
                 className="absolute top-[-40px] right-[-40px] w-52 h-52 rounded-full pointer-events-none"
                 style={{
-                  background:
-                    "radial-gradient(circle, rgba(99,102,241,0.16), transparent 70%)",
+                  background: "radial-gradient(circle, rgba(245,158,11,0.12), transparent 70%)",
                 }}
               />
               <div
                 className="absolute bottom-[-24px] left-[-24px] w-36 h-36 rounded-full pointer-events-none"
                 style={{
-                  background:
-                    "radial-gradient(circle, rgba(129,140,248,0.07), transparent 70%)",
+                  background: "radial-gradient(circle, rgba(245,158,11,0.06), transparent 70%)",
                 }}
               />
 
               <div className="relative z-10">
                 <p
                   className="font-mono text-[0.62rem] uppercase tracking-[0.15em] mb-4"
-                  style={{ color: "rgba(99,102,241,0.6)" }}
+                  style={{ color: "rgba(245,158,11,0.5)" }}
                 >
                   Availability
                 </p>
@@ -178,9 +162,7 @@ export default function Contact() {
                 >
                   UK-based
                   <br />
-                  <span style={{ color: "var(--color-accent)" }}>
-                    No sponsorship required
-                  </span>
+                  <span style={{ color: "var(--color-accent)" }}>No sponsorship required</span>
                 </p>
                 <p
                   className="text-[0.83rem] leading-[1.6] mb-4 pl-3 border-l-2"
@@ -189,15 +171,10 @@ export default function Contact() {
                     borderColor: "var(--color-accent)",
                   }}
                 >
-                  Graduate Route visa from September 2026 — 2 years full-time
-                  work rights. No cost or paperwork for the employer.
+                  Graduate Route visa from September 2026. 2 years full-time work rights. No cost or paperwork for the employer.
                 </p>
-                <p
-                  className="font-mono text-[0.68rem]"
-                  style={{ color: "var(--color-t4)" }}
-                >
-                  Currently: MSc Data Science &middot; King&apos;s College
-                  London &middot; London, UK
+                <p className="font-mono text-[0.68rem]" style={{ color: "var(--color-t4)" }}>
+                  Currently: MSc Data Science &middot; King&apos;s College London &middot; London, UK
                 </p>
               </div>
             </div>

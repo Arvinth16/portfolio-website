@@ -52,11 +52,7 @@ export default function Stack() {
   const inView = useInView(ref, { once: true, margin: "-10%" });
 
   return (
-    <section
-      id="stack"
-      className="py-24"
-      style={{ background: "var(--color-bg-1)" }}
-    >
+    <section id="stack" className="py-24" style={{ background: "var(--color-bg-1)" }}>
       <div className="max-w-[1100px] mx-auto px-6">
         <div className="mb-14">
           <span
@@ -76,10 +72,7 @@ export default function Stack() {
           </h2>
         </div>
 
-        <div
-          ref={ref}
-          className="grid md:grid-cols-3 gap-10"
-        >
+        <div ref={ref} className="grid md:grid-cols-3 gap-10">
           {groups.map(({ label, tools }, gi) => (
             <motion.div
               key={label}
@@ -88,7 +81,7 @@ export default function Stack() {
               transition={{
                 delay: gi * 0.1,
                 duration: 0.6,
-                ease: [0.16, 1, 0.3, 1] as [number,number,number,number],
+                ease: [0.16, 1, 0.3, 1] as [number, number, number, number],
               }}
             >
               <p
@@ -106,7 +99,7 @@ export default function Stack() {
                       tier === 1
                         ? {
                             background: "var(--color-accent-d)",
-                            border: "1px solid rgba(99,102,241,0.25)",
+                            border: "1px solid rgba(245,158,11,0.25)",
                             color: "var(--color-accent)",
                           }
                         : {

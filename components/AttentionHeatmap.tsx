@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 
 interface Cell {
   r: number;
@@ -20,11 +20,11 @@ function buildCells(rows = 8, cols = 12): Cell[] {
       const noise = Math.random() * 0.28;
       const v = Math.min(1, Math.max(0, diagProx * 0.68 + firstTok + lastTok + noise));
       cells.push({
-        r: Math.round(15 + v * 90),
-        g: Math.round(15 + v * 85),
-        b: Math.round(35 + v * 220),
-        a: 0.12 + v * 0.88,
-        opacity: 0.2 + v * 0.8,
+        r: Math.round(30 + v * 225),
+        g: Math.round(15 + v * 128),
+        b: Math.round(2 + v * 8),
+        a: 0.1 + v * 0.9,
+        opacity: 0.15 + v * 0.85,
       });
     }
   }
@@ -39,12 +39,12 @@ export default function AttentionHeatmap() {
 
   return (
     <div className="relative">
-      {/* Radial glow */}
+      {/* Ambient glow */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
           background:
-            "radial-gradient(ellipse 120% 100% at 50% 50%, rgba(99,102,241,0.12) 0%, transparent 70%)",
+            "radial-gradient(ellipse 120% 100% at 50% 50%, rgba(245,158,11,0.08) 0%, transparent 70%)",
         }}
       />
 
@@ -60,7 +60,7 @@ export default function AttentionHeatmap() {
           className="grid gap-[3px]"
           style={{ gridTemplateColumns: "repeat(12, 1fr)" }}
           role="img"
-          aria-label="DistilBERT attention weight heatmap"
+          aria-label="DistilBERT attention weight heatmap showing diagonal pattern across 8 rows and 12 token positions"
         >
           {cells.current.map((cell, i) => (
             <div
@@ -81,18 +81,11 @@ export default function AttentionHeatmap() {
           IoT Intrusion Detection &middot; 720,927 network flows &middot; 34 attack classes
         </div>
 
-        {/* Axis labels */}
         <div className="flex justify-between mt-2">
-          <span
-            className="font-mono text-[0.55rem]"
-            style={{ color: "var(--color-t4)" }}
-          >
-            Token position →
+          <span className="font-mono text-[0.55rem]" style={{ color: "var(--color-t4)" }}>
+            Token position &rarr;
           </span>
-          <span
-            className="font-mono text-[0.55rem]"
-            style={{ color: "var(--color-accent)", opacity: 0.5 }}
-          >
+          <span className="font-mono text-[0.55rem]" style={{ color: "var(--color-accent)", opacity: 0.5 }}>
             High attention
           </span>
         </div>

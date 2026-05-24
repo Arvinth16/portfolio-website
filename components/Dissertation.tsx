@@ -57,52 +57,62 @@ export default function Dissertation() {
       className="relative py-24 overflow-hidden"
       style={{ background: "var(--color-bg-1)" }}
     >
-      {/* Grid bg */}
+      {/* Hexagonal mesh background — amber tint */}
       <div
         className="absolute inset-0 pointer-events-none"
         style={{
-          backgroundImage: `
-            linear-gradient(rgba(99,102,241,0.022) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(99,102,241,0.022) 1px, transparent 1px)
-          `,
-          backgroundSize: "48px 48px",
+          backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='84'%3E%3Cpath d='M24 56L0 42L0 14L24 0L48 14L48 42Z' fill='none' stroke='rgba(245,158,11,0.025)' stroke-width='1'/%3E%3Cpath d='M24 84L0 70L0 42L24 28L48 42L48 70Z' fill='none' stroke='rgba(245,158,11,0.025)' stroke-width='1'/%3E%3C/svg%3E")`,
+          backgroundSize: "48px 84px",
         }}
       />
 
       <div className="relative max-w-[1100px] mx-auto px-6">
-        <div className="mb-12">
-          <span
-            className="block font-mono text-[0.7rem] uppercase tracking-[0.12em] mb-3"
-            style={{ color: "var(--color-accent)" }}
-          >
-            MSc Dissertation &middot; 2025&ndash;2026
-          </span>
-          <h2
-            className="font-heading font-bold leading-[1.08] tracking-[-1.5px] mb-4"
+        {/* Section header — different treatment from Projects */}
+        <div className="mb-12 flex items-end justify-between flex-wrap gap-4">
+          <div>
+            <h2
+              className="font-heading font-bold leading-[1.08] tracking-[-1.5px] mb-2"
+              style={{
+                fontSize: "clamp(1.9rem, 3.2vw, 2.8rem)",
+                color: "var(--color-t1)",
+              }}
+            >
+              LLM Fine-Tuning for
+              <br />
+              IoT Intrusion Detection
+            </h2>
+            <p className="font-mono text-[0.72rem]" style={{ color: "var(--color-t3)" }}>
+              MSc Dissertation &middot; King&apos;s College London &middot; 2025&ndash;2026
+            </p>
+          </div>
+          <div
+            className="px-3 py-1.5 rounded-lg font-mono text-[0.68rem] border"
             style={{
-              fontSize: "clamp(1.9rem, 3.2vw, 2.8rem)",
-              color: "var(--color-t1)",
+              border: "1px solid rgba(245,158,11,0.2)",
+              color: "var(--color-accent)",
+              background: "rgba(245,158,11,0.05)",
             }}
           >
-            LLM Fine-Tuning for
-            <br />
-            IoT Intrusion Detection
-          </h2>
-          <p
-            className="text-[1rem] max-w-[580px] leading-[1.75]"
-            style={{ color: "var(--color-t2)" }}
-          >
-            DistilBERT fine-tuned on 720,927 network flow records &mdash; a
-            novel parser-free approach that treats tabular security data as
-            natural language. Chose DistilBERT over BERT-base for 40% inference
-            speedup with only a 3% accuracy tradeoff. SHAP explainability layer
-            explains every prediction.
-          </p>
+            Published research
+          </div>
         </div>
 
+        <p
+          className="text-[1rem] max-w-[580px] leading-[1.75] mb-12"
+          style={{ color: "var(--color-t2)" }}
+        >
+          DistilBERT fine-tuned on 720,927 network flow records. A novel parser-free approach
+          treating tabular security data as natural language. Chose DistilBERT over BERT-base
+          for 40% inference speedup with only 3% accuracy tradeoff. SHAP explainability on every prediction.
+        </p>
+
         <div className="grid lg:grid-cols-[1.2fr_1fr] gap-12 items-start">
-          {/* SHAP Chart */}
-          <div
+          {/* SHAP Chart — blur+slide entrance */}
+          <motion.div
+            ref={ref}
+            initial={{ opacity: 0, x: -24, filter: "blur(6px)" }}
+            animate={inView ? { opacity: 1, x: 0, filter: "blur(0px)" } : {}}
+            transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
             className="rounded-[var(--radius-lg)] p-8 border"
             style={{
               background: "var(--color-bg-2)",
@@ -115,24 +125,18 @@ export default function Dissertation() {
             >
               SHAP Feature Importance
             </p>
-            <p
-              className="font-mono text-[0.72rem] mb-7"
-              style={{ color: "var(--color-t3)" }}
-            >
+            <p className="font-mono text-[0.72rem] mb-7" style={{ color: "var(--color-t3)" }}>
               Top drivers of attack classification predictions
             </p>
 
-            <div ref={ref} className="flex flex-col gap-3.5">
+            <div className="flex flex-col gap-3.5">
               {shapFeatures.map(({ name, value, pct }, i) => (
                 <div
                   key={name}
                   className="grid gap-3 items-center"
                   style={{ gridTemplateColumns: "130px 1fr 48px" }}
                 >
-                  <span
-                    className="font-mono text-[0.75rem]"
-                    style={{ color: "var(--color-t2)" }}
-                  >
+                  <span className="font-mono text-[0.75rem]" style={{ color: "var(--color-t2)" }}>
                     {name}
                   </span>
                   <div
@@ -142,15 +146,14 @@ export default function Dissertation() {
                     <motion.div
                       className="h-full rounded-full"
                       style={{
-                        background:
-                          "linear-gradient(90deg, var(--color-accent), #a5b4fc)",
+                        background: "linear-gradient(90deg, var(--color-accent), #FCD34D)",
                       }}
                       initial={{ width: 0 }}
                       animate={inView ? { width: pct } : { width: 0 }}
                       transition={{
                         delay: i * 0.09,
                         duration: 1.1,
-                        ease: [0.16, 1, 0.3, 1] as [number,number,number,number],
+                        ease: [0.16, 1, 0.3, 1] as [number, number, number, number],
                       }}
                     />
                   </div>
@@ -163,10 +166,15 @@ export default function Dissertation() {
                 </div>
               ))}
             </div>
-          </div>
+          </motion.div>
 
           {/* Metrics */}
-          <div className="flex flex-col gap-3.5">
+          <motion.div
+            initial={{ opacity: 0, x: 16 }}
+            animate={inView ? { opacity: 1, x: 0 } : {}}
+            transition={{ delay: 0.2, duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
+            className="flex flex-col gap-3.5"
+          >
             {metrics.map(({ num, name, detail }) => (
               <div
                 key={name}
@@ -182,16 +190,10 @@ export default function Dissertation() {
                 >
                   {num}
                 </p>
-                <p
-                  className="font-semibold text-[0.85rem] mb-0.5"
-                  style={{ color: "var(--color-t1)" }}
-                >
+                <p className="font-semibold text-[0.85rem] mb-0.5" style={{ color: "var(--color-t1)" }}>
                   {name}
                 </p>
-                <p
-                  className="font-mono text-[0.7rem]"
-                  style={{ color: "var(--color-t3)" }}
-                >
+                <p className="font-mono text-[0.7rem]" style={{ color: "var(--color-t3)" }}>
                   {detail}
                 </p>
               </div>
@@ -217,7 +219,7 @@ export default function Dissertation() {
                     className="px-2.5 py-1 rounded-md font-mono text-[0.7rem] border"
                     style={{
                       background: "var(--color-accent-d)",
-                      border: "1px solid rgba(99,102,241,0.2)",
+                      border: "1px solid rgba(245,158,11,0.2)",
                       color: "var(--color-accent)",
                     }}
                   >
@@ -226,7 +228,7 @@ export default function Dissertation() {
                 ))}
               </div>
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

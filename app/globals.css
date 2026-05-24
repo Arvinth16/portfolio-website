@@ -2,30 +2,30 @@
 
 @theme {
   /* ── Backgrounds ── */
-  --color-bg:      #030305;
-  --color-bg-1:    #0a0a0e;
-  --color-bg-2:    #0f0f14;
-  --color-surface: rgba(255, 255, 255, 0.02);
+  --color-bg:      #080C14;
+  --color-bg-1:    #0C1018;
+  --color-bg-2:    #111620;
+  --color-surface: rgba(255, 255, 255, 0.025);
 
   /* ── Borders ── */
-  --color-border:   rgba(255, 255, 255, 0.07);
-  --color-border-h: rgba(99, 102, 241, 0.4);
+  --color-border:   rgba(255, 255, 255, 0.065);
+  --color-border-h: rgba(245, 158, 11, 0.45);
 
-  /* ── Accent ── */
-  --color-accent:   #6366f1;
-  --color-accent-2: #818cf8;
-  --color-accent-d: rgba(99, 102, 241, 0.1);
-  --color-accent-g: rgba(99, 102, 241, 0.05);
+  /* ── Accent — Amber ── */
+  --color-accent:   #F59E0B;
+  --color-accent-2: #FCD34D;
+  --color-accent-d: rgba(245, 158, 11, 0.08);
+  --color-accent-g: rgba(245, 158, 11, 0.04);
 
   /* ── Text ── */
-  --color-t1: #f1f5f9;
-  --color-t2: #94a3b8;
-  --color-t3: #475569;
-  --color-t4: #1e293b;
+  --color-t1: #F5F6F8;
+  --color-t2: #8A9AAE;
+  --color-t3: #48566A;
+  --color-t4: #1C2535;
 
   /* ── Typography ── */
-  --font-heading: var(--font-space-grotesk), sans-serif;
-  --font-body:    var(--font-inter), sans-serif;
+  --font-heading: var(--font-bricolage), sans-serif;
+  --font-body:    var(--font-manrope), sans-serif;
   --font-mono:    var(--font-jetbrains-mono), monospace;
 
   /* ── Radius ── */
