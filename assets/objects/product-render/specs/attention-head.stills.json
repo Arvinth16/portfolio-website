@@ -1,0 +1,63 @@
+{
+ "id": "attention-head",
+ "made": "2026-11-10T10:43:48.485Z",
+ "px": 1100,
+ "grounds": [
+  "dark"
+ ],
+ "colors": [
+  "graphite"
+ ],
+ "variants": {
+  "three-quarter": {
+   "view": "three-quarter",
+   "scene": null,
+   "off": false,
+   "grounds": [
+    "dark"
+   ],
+   "stills": {
+    "dark": {
+     "graphite": {
+      "file": "stills/attention-head-three-quarter-graphite-dark.webp",
+      "half": "stills/attention-head-three-quarter-graphite-dark-half.webp",
+      "w": 1141,
+      "h": 744
+     }
+    }
+   },
+   "box": [
+    0.0061,
+    0.0081,
+    0.9702,
+    0.9839
+   ],
+   "px": 1100
+  },
+  "top": {
+   "view": "top",
+   "scene": null,
+   "off": false,
+   "grounds": [
+    "dark"
+   ],
+   "stills": {
+    "dark": {
+     "graphite": {
+      "file": "stills/attention-head-top-graphite-dark.webp",
+      "half": "stills/attention-head-top-graphite-dark-half.webp",
+      "w": 1135,
+      "h": 1129
+     }
+    }
+   },
+   "box": [
+    0.0053,
+    0.0053,
+    0.9771,
+    0.9167
+   ],
+   "px": 1100
+  }
+ }
+}

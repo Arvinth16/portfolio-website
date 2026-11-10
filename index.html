@@ -1,536 +1,717 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-ground="sky" data-buttons="solid" data-motion>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- Primary Meta -->
-  <title>Arvinth Srinivasasekar — ML Engineer & Data Scientist | London</title>
-  <meta name="description" content="ML engineer and data scientist specialising in transformer fine-tuning, production ML systems, and explainable AI. MSc Data Science, King's College London. UK-based, no sponsorship required from September 2026.">
-  <meta name="keywords" content="ML engineer London, data scientist London, transformer fine-tuning, production ML, XGBoost, PyTorch, HuggingFace, explainable AI, SHAP, FastAPI, AI engineer, NLP engineer">
-  <meta name="author" content="Arvinth Srinivasasekar">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://arvinthsrinivas.me/">
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://arvinthsrinivas.me/">
-  <meta property="og:title" content="Arvinth Srinivasasekar — ML Engineer | London">
-  <meta property="og:description" content="ML engineer specialising in transformer fine-tuning, production ML systems, and explainable AI. Built and shipped 3 ML systems while completing MSc at King's College London.">
-  <meta property="og:image" content="https://arvinthsrinivas.me/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:site_name" content="Arvinth Srinivasasekar">
-  <meta property="og:locale" content="en_GB">
-
-  <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://arvinthsrinivas.me/">
-  <meta name="twitter:title" content="Arvinth Srinivasasekar — ML Engineer | London">
-  <meta name="twitter:description" content="ML engineer: transformer fine-tuning, production ML, explainable AI. MSc Data Science, King's College London.">
-  <meta name="twitter:image" content="https://arvinthsrinivas.me/og-image.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23818cf8'/><text x='16' y='22' font-family='monospace' font-size='16' font-weight='bold' text-anchor='middle' fill='%23000'>a.</text></svg>">
-  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect width='180' height='180' rx='40' fill='%23818cf8'/><text x='90' y='125' font-family='monospace' font-size='90' font-weight='bold' text-anchor='middle' fill='%23000'>a.</text></svg>">
-
-  <!-- Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Arvinth Srinivasasekar",
-    "url": "https://arvinthsrinivas.me",
-    "jobTitle": "ML Engineer & Data Scientist",
-    "alumniOf": [
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "King's College London",
-        "description": "MSc Data Science, 2025-2026"
-      },
-      {
-        "@type": "CollegeOrUniversity",
-        "name": "VIT Vellore",
-        "description": "B.Tech Computer Science & Engineering (IoT), 2021-2025"
-      }
-    ],
-    "knowsAbout": ["Machine Learning", "NLP", "Transformer Models", "Explainable AI", "Production ML Systems", "Python", "PyTorch", "HuggingFace", "XGBoost", "FastAPI"],
-    "sameAs": [
-      "https://www.linkedin.com/in/arvinthsrinivas",
-      "https://github.com/Arvinth16"
-    ],
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "London",
-      "addressCountry": "GB"
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arvinth Srinivasasekar: AI engineer for LLM systems in production</title>
+<meta name="description" content="AI engineer who fine-tunes, serves and ships models: a coaching API with its own private model server, a daily job-search agent and a DistilBERT intrusion detector trained on 720,927 network flows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arvinth Srinivasasekar: AI engineer for LLM systems in production">
+<meta property="og:description" content="AI engineer who fine-tunes, serves and ships models. Based in London, working anywhere.">
+<meta property="og:image" content="https://arvinthsrinivas.me/share.jpg">
+<meta property="og:url" content="https://arvinthsrinivas.me/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="canonical" href="https://arvinthsrinivas.me/">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Arvinth Srinivasasekar","url":"https://arvinthsrinivas.me","jobTitle":"AI engineer","alumniOf":[{"@type":"CollegeOrUniversity","name":"King's College London"},{"@type":"CollegeOrUniversity","name":"Vellore Institute of Technology"}],"sameAs":["https://www.linkedin.com/in/arvinthsrinivas","https://github.com/Arvinth16"],"address":{"@type":"PostalAddress","addressLocality":"London","addressCountry":"GB"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #0c0c0d; --p-surface: #161617; --p-ink: #f3f3f2; --p-muted: #a3a3a6;
+  --p-accent: #e4e4e4; --p-accent-ink: #0c0c0d; --p-action: #f3f3f2; --p-action-ink: #0c0c0d;
+  --p-inv-bg: #d6d6d8; --p-inv-surface: #c6c6c9; --p-inv-ink: #0c0c0d; --p-inv-muted: #47474a;
+  --p-inv-accent: #0c0c0d; --p-inv-accent-ink: #d6d6d8; --p-inv-action: #0c0c0d; --p-inv-action-ink: #d6d6d8;
+  --font-display: "Instrument Sans", system-ui, sans-serif;
+  --font-text: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.028em;
+  --display-tracking-xl: -0.036em;
+  --display-stretch: 96%;
+  --ly-scale: 1.04;
+}
+/* the lit ground behind UI and the render, in the page's own greys */
+html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --ground-ink: #1c1c1e; --ground-muted: #4c4c50; --ground-accent: #5d5e62; }
+</style>
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="assets/ui/window/fragment.css">
+<link rel="stylesheet" href="assets/ui/chat/fragment.css">
+<link rel="stylesheet" href="assets/ui/voice/fragment.css">
+<link rel="stylesheet" href="assets/ui/stat/fragment.css">
+<link rel="stylesheet" href="assets/ui/pipeline-board/fragment.css">
+<link rel="stylesheet" href="assets/ui/terminal-run/fragment.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<link rel="modulepreload" href="assets/moments/counter-rolls/moment.js">
+<script>document.documentElement.classList.add('sc-js');setTimeout(()=>document.documentElement.classList.add('sc-safe'),2500)</script>
+<link rel="stylesheet" href="assets/scenes/scenes.css">
+<link rel="stylesheet" href="assets/scenes/parts-lock-into-the-whole/scene.css">
+<style>
+  /* app-frame: the one window across the wrap (sections-library.md, app-frame) */
+  .app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-7); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
+  .app > .app__pane { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+  .app > .app__pane + .app__pane { border-left: 1px solid var(--u-line); }
+  .app > .app__pane > .ui-panel { width: 100%; border: 0; border-radius: 0; box-shadow: none; }
+  .app > .app__pane::after { content: ""; position: absolute; inset: auto 0 0 0; height: 64px; background: linear-gradient(transparent, var(--u-bg)); pointer-events: none; }
+  .app .ui-win__crumb img.ui-brand { border-radius: 4px; }
+  @media (min-width: 1024px) and (max-width: 1279px) { .app.ui { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); } }
+  @media (max-width: 1023px) {
+    .app.ui { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .app > .app__pane--list { max-height: 252px; }
+    .app > .app__pane--list::after { display: none; }
+    .app .ui-win__side { display: none; }
+    .app .ui-win__body { grid-template-columns: minmax(0, 1fr); }
+    .app > .app__pane + .app__pane { border-left: 0; border-top: 1px solid var(--u-line); }
   }
-  </script>
+  @media (max-width: 639px) {
+    .app.ui { grid-template-rows: minmax(0, 1fr); }
+    .app > .app__pane--list { display: none; }
+    .app > .app__pane + .app__pane { border-top: 0; }
+  }
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  /* the big scene's screen: the CHONS plan console, cut along its own panels */
+  .pl__ui { --cx-line: color-mix(in oklab, var(--ink) 10%, transparent); --cx-soft: color-mix(in oklab, var(--ink) 5%, transparent); }
+  .pl__ui .pl__panel { padding: 12px 14px; }
+  .pl__bar { display: flex; align-items: center; gap: 16px; padding-block: 0 !important; }
+  .pl__bar .cx-brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
+  .pl__bar .cx-brand img { width: 18px; height: 18px; border-radius: 4px; }
+  .pl__bar .cx-tabs { display: flex; gap: 14px; color: var(--muted); }
+  .pl__bar .cx-tabs b { color: var(--ink); font-weight: 500; }
+  .pl__bar .cx-client { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; color: var(--muted); }
+  .cx-av { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--cx-soft); font-size: 10px; font-weight: 500; color: var(--ink); }
+  .pl__side .cx-day { display: flex; justify-content: space-between; gap: 8px; padding: 7px 8px; border-radius: 8px; color: var(--muted); }
+  .pl__side .cx-day b { color: var(--ink); font-weight: 500; }
+  .pl__side .cx-day.is-on { background: var(--cx-soft); color: var(--ink); }
+  .pl__side .cx-label { font-size: 11px; color: var(--muted); margin: 0 0 6px 8px; }
+  .pl__main .pl__title { margin: 0 0 12px; font-size: 20px; font-weight: 500; letter-spacing: -0.01em; }
+  .pl__main .pl__title .pl__title-word { font-variant-numeric: tabular-nums; }
+  .pl__main .pl__title small { font-size: 13px; color: var(--muted); font-weight: 400; margin-left: 8px; }
+  .cx-row { display: grid; grid-template-columns: 92px minmax(0, 1fr) 96px; align-items: center; gap: 12px; padding: 8px 0; border-top: 1px solid var(--cx-line); }
+  .cx-row:first-of-type { border-top: 0; }
+  .cx-row .cx-val { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink); }
+  .cx-row .cx-val small { color: var(--muted); }
+  .cx-bar { height: 6px; border-radius: 3px; background: var(--cx-soft); overflow: hidden; }
+  .cx-bar i { display: block; height: 100%; width: var(--w); background: var(--ink); border-radius: 3px; }
+  .cx-bar i.is-accent { background: var(--accent); }
+  .cx-why { margin: 14px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--cx-soft); color: var(--ink); }
+  .cx-why .cx-lang { display: inline-flex; gap: 6px; margin-left: 8px; color: var(--muted); font-size: 11px; }
+  .cx-why .cx-lang b { color: var(--ink); font-weight: 500; }
+  .pl__insp .cx-h { font-size: 11px; color: var(--muted); margin: 2px 0 8px; }
+  .pl__insp .cx-kv { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-top: 1px solid var(--cx-line); }
+  .pl__insp .cx-kv:first-of-type { border-top: 0; }
+  .pl__insp .cx-kv b { font-weight: 500; font-variant-numeric: tabular-nums; }
+  .pl__insp .cx-kv .is-down { color: var(--accent); }
+  .cx-note { margin: 12px 0 0; padding: 10px; border-radius: 10px; border: 1px solid var(--cx-line); }
+  .cx-note .cx-who { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; color: var(--muted); font-size: 11px; }
+  .cx-chip { display: inline-block; margin-top: 10px; padding: 3px 8px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 11px; font-weight: 500; }
+  @media (max-width: 767px) { .pl__bar .cx-tabs, .pl__bar .cx-client span { display: none; } .cx-row { grid-template-columns: 72px minmax(0, 1fr) 80px; } }
+
+  /* the pinned chapters' three screens: drawn windows in the shared frame */
+  .pcv { position: relative; width: 100%; aspect-ratio: 4 / 3; background: var(--card, var(--surface)); border: 1px solid var(--cx-line, color-mix(in oklab, var(--ink) 10%, transparent)); border-radius: var(--r-md); overflow: hidden; display: grid; place-items: center; padding: 24px; }
+  [data-moment="pinned-chapters"].is-live .pcv { height: 100%; aspect-ratio: auto; border: 0; border-radius: 0; }
+  [data-moment="pinned-chapters"]:not(.is-live) .mo-pc__step .pcv { max-height: 30svh; }
+  @media (max-width: 639px) { [data-moment="pinned-chapters"]:not(.is-live) .mo-pc__step .pcv { aspect-ratio: 16 / 9; max-height: 26svh; padding: 16px; } }
+  .pcv .ui-panel { width: min(100%, 380px); }
+  .pcv .ui-panel.ui-chat { max-width: 380px; }
+  .pcv .cx-kv { display: flex; justify-content: space-between; gap: 8px; padding: 7px 0; border-top: 1px solid var(--cx-line, color-mix(in oklab, var(--ink) 10%, transparent)); font-size: 13px; }
+  .pcv .cx-kv:first-of-type { border-top: 0; }
+  .pcv .cx-kv b { font-weight: 500; font-variant-numeric: tabular-nums; }
+  .pcv .cx-head { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; font-size: 13px; font-weight: 500; }
+  .pcv .cx-head .ui-chip { margin-left: auto; }
+  .pcv .cx-ta { font-size: 15px; line-height: 1.5; }
+  .pcv .cx-strike { text-decoration: line-through; color: var(--muted); }
+  .pcv .cx-fix { color: var(--accent-text, var(--accent)); font-weight: 500; }
+  .pcv .cx-body { font-size: 13px; line-height: 1.5; padding: 12px 14px; }
+  .pcv .cx-body + .cx-body { border-top: 1px solid var(--cx-line, color-mix(in oklab, var(--ink) 10%, transparent)); }
+  .pcv .ui-chip--accent { color: var(--accent-text, var(--accent)); }
+
+  /* the bento's panels (one height for the group) and the research frame */
+  #work .panel, #more .panel { --p-h: 336px; }
+  #work .card--row h3 .link { font: inherit; }
+  @media (max-width: 639px) { #work .panel { --p-h: 430px; } #more .panel { --p-h: 264px; } }
+  #research .frame[data-product] { aspect-ratio: 5 / 4; background: var(--ground-bg); border-radius: var(--r-lg); overflow: hidden; }
+  #research .proof { margin-top: var(--s-7); }
+  #research .proof .t-stat { margin: 0; }
+  #research .proof .t-small { margin-top: var(--s-2); }
+  #questions .tools { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-7); max-width: 300px; }
+  /* the hero: a photograph layer, the render in the middle, words in the corners */
+  /* the sky of the scene: dark overhead, bright haze at the horizon (the scene's fog is the same grey) */
+  .hero--ai { overflow: hidden; background: linear-gradient(to bottom, #0c0c0d 0, #1d1d1f 14%, #57575a 36%, #909093 52%, #909093 60%, #0c0c0d 100%); }
+  .hero--ai .hero__bg { transition: opacity 700ms ease; }
+  .hero--ai.is-gl .hero__bg { opacity: 0; }
+  .hero--ai .hero__bg { position: absolute; top: var(--nav); left: 0; z-index: 0; width: 100%; height: calc(100% - var(--nav)); max-width: none; object-fit: cover; object-position: 50% 58%; filter: brightness(1.02) contrast(1.04); }
+  .hero--ai::after { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background:
+      linear-gradient(to bottom, rgb(12 12 13 / 0.9) 0, rgb(12 12 13 / 0.78) 16%, rgb(12 12 13 / 0.5) 26%, rgb(12 12 13 / 0.04) 42%, rgb(12 12 13 / 0.42) 66%, rgb(12 12 13 / 0.9) 90%, var(--bg) 100%); }
+  .hero--ai .hero__gl { position: absolute; top: var(--nav); left: 0; z-index: 1; width: 100%; height: calc(100% - var(--nav)); display: block; opacity: 0; transition: opacity 500ms ease; pointer-events: none; }
+  .hero--ai.is-gl .hero__gl { opacity: 1; }
+  /* one film grain over the photograph and the render, so they read as one picture */
+  .hero__grain { position: absolute; inset: var(--nav) 0 0 0; z-index: 1; pointer-events: none; opacity: 0.16; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .hero--ai > .wrap { position: relative; z-index: 2; }
+  .hero__pause { grid-column: 8; grid-row: 3; align-self: end; justify-self: end; display: none; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgb(243 243 242 / 0.18); background: rgb(22 22 23 / 0.7); color: var(--ink); cursor: pointer; }
+  .hero--ai.is-gl .hero__pause { display: grid; }
+  .hero__pause[aria-pressed="true"] svg path { d: path("M4 2.5l5 3.5-5 3.5z"); fill: currentColor; stroke: none; }
+  @media (max-width: 1023px) { .hero__pause { grid-column: 6; } }
+  @media (max-width: 639px) { .hero--ai .hero__pause { grid-column: 1; grid-row: 2; align-self: start; justify-self: end; margin-top: -14px; } }
+  .hero--ai .hero__in { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto minmax(0, 1fr) auto; column-gap: var(--gutter); height: 100%; }
+  .hero__tags { grid-column: 1 / span 4; grid-row: 1; list-style: none; margin: 0; padding: 0; font: 400 12px/2 var(--font-mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink); }
+  .hero--ai .hero__lead { grid-column: 9 / -1; grid-row: 1; margin: 0; max-width: none; font-size: 18px; line-height: 1.5; }
+  .hero--ai .hero__stage { position: absolute; inset: 0 16.5%; z-index: -1; min-height: 0; margin: 0; background: none; border-radius: 0; overflow: visible; }
+  .hero--ai .hero__stage > #relief { position: absolute; inset: 12% 0 13%; background: none; border: 0; padding: 0; overflow: hidden; }
+  .hero__title { grid-column: 1 / span 7; grid-row: 3; align-self: end; }
+  .hero__chip { margin: 0 0 var(--s-3); font: 400 12px/1.4 var(--font-mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink); }
+  .hero--ai h1 { margin: 0; }
+  .hero__card { grid-column: 9 / -1; grid-row: 3; align-self: end; display: flex; align-items: center; gap: var(--s-4); padding: var(--s-3); border-radius: var(--r-md); background: rgb(22 22 23 / 0.92); border: 1px solid rgb(243 243 242 / 0.12); }
+  .hero__card img { width: 96px; height: 96px; border-radius: calc(var(--r-md) - 4px); object-fit: cover; object-position: 50% 0; background: #2a2b2d; }
+  .hero__card-name { margin: 0; font-size: 18px; font-weight: 500; }
+  .hero__card-role { margin: 2px 0 var(--s-3); font: 400 11px/1.4 var(--font-mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+  @media (max-width: 1023px) {
+    .hero--ai .hero__lead { grid-column: 7 / -1; font-size: 16px; }
+    .hero--ai .hero__stage { inset: 0; }
+    .hero__title { grid-column: 1 / span 6; }
+    .hero__card { grid-column: 7 / -1; }
+  }
+  @media (max-width: 639px) {
+    .hero--ai .hero__in { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto auto auto; row-gap: var(--s-4); }
+    .hero__tags { display: none; }
+    .hero--ai .hero__stage { position: relative; inset: auto; grid-column: 1; grid-row: 1; z-index: 0; }
+    .hero--ai .hero__stage > #relief { inset: 0; }
+    .hero__title { grid-column: 1; grid-row: 2; }
+    .hero--ai .hero__lead { grid-column: 1; grid-row: 3; }
+    .hero__card { grid-column: 1; grid-row: 4; }
+    .hero__card img { width: 72px; height: 72px; }
+    .hero__card-role { margin-bottom: var(--s-2); }
+  }
+  #relief:focus-within { outline: 2px solid var(--action); outline-offset: -2px; border-radius: var(--r-md); }
+  .close--word .close__word { padding-top: 0.16em; }
+  @media (max-width: 639px) {
+    [data-moment="pinned-chapters"]:not(.is-live) .mo-pc__step .pcv { aspect-ratio: auto; max-height: none; padding: 16px; }
+    [data-moment="pinned-chapters"]:not(.is-live) .mo-pc__step .pcv { min-height: 300px; }
+  }
+</style>
 </head>
 <body>
+<!-- type: software (an ML engineer whose products are software and AI: site-kind software)
+     deal: hero product (a 3D render on the stage: the brief asks for 3D), nav nav-centre, close close-word, footer footer-columns,
+     rhythm space, buttons solid, mark initial, ground sky; palette monochrome graphite from the client's reference (near-black ground, white ink, no hue), type instrument.
+     effect: the big scene parts-lock-into-the-whole (#engine). moments: pinned-chapters (#coach), counter-rolls (#research). -->
 
-  <!-- NAV -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="#" class="nav-logo">arvinth<span class="accent">.</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#work">Work</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact" class="nav-cta">Get in touch</a></li>
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">A</span>Arvinth</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#work">Work</a></div>
+      <div class="nav__item"><a class="nav__link" href="#chons">CHONS</a></div>
+      <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
+      <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--secondary" href="mailto:arvinthsrinivas@gmail.com">Email Arvinth</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO: one WebGL scene (assets/hero3d.js): a glass neural network over dark ground in fog; the photograph is its loading picture.
+       Words in the four corners of the frame; the main action on the card at the lower right. -->
+  <section class="hero hero--ai" data-enter aria-labelledby="hero-h">
+    <img class="hero__bg" src="assets/img/lava-field.jpg" srcset="assets/img/lava-field-1200.jpg 1200w, assets/img/lava-field.jpg 2000w" sizes="(max-width: 639px) 400vw, 100vw" alt="" aria-hidden="true" fetchpriority="high" data-source="library" data-subject="A lava field in fog, Iceland">
+    <canvas class="hero__gl" aria-hidden="true"></canvas>
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="wrap"><div class="hero-text hero__in">
+      <ul class="hero__tags" aria-label="What I do">
+        <li>/ LLM fine-tuning</li>
+        <li>/ Agents and RAG</li>
+        <li>/ Private model serving</li>
       </ul>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-grid-bg"></div>
-    <div class="hero-container">
-      <div class="hero-left">
-        <div class="hero-badge">
-          <span class="badge-dot"></span>
-          MSc Data Science &middot; King's College London &middot; 2026
-        </div>
-        <h1 class="hero-name">Arvinth<br>Srinivasa<span class="accent">sekar</span></h1>
-        <p class="hero-tagline">I build ML systems that ship to production — not just notebooks.</p>
-        <p class="hero-result">Built and shipped 3 ML systems while completing MSc at King's College London.</p>
-
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-num" data-target="720927" data-format="comma">0</span>
-            <span class="stat-label">Training records</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num" data-target="34" data-format="plain">0</span>
-            <span class="stat-label">Attack classes</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num" data-target="81" data-format="percent">0</span>
-            <span class="stat-label">Classifier accuracy</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num" data-target="92" data-format="percent">0</span>
-            <span class="stat-label">Real-time recognition</span>
-          </div>
-        </div>
-
-        <div class="hero-ctas">
-          <a href="#work" class="cta-primary">View my work</a>
-          <a href="https://github.com/Arvinth16" target="_blank" class="cta-secondary">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-            </svg>
-            GitHub
-          </a>
-        </div>
+      <p class="hero__lead">I build AI systems that run: a coaching API with its own model server, a daily job agent, and a DistilBERT detector trained on 720,927 flows.</p>
+      <div class="hero__title">
+        <p class="hero__chip">3 AI systems shipped</p>
+        <h1 id="hero-h">AI engineer.<br>Models that ship.</h1>
       </div>
-
-      <div class="hero-right">
-        <div class="heatmap-container">
-          <div class="heatmap-label">DistilBERT Attention Weights &middot; Layer 6 &middot; Head 4</div>
-          <div class="heatmap-grid" id="heatmap"></div>
-          <div class="heatmap-caption">IoT Intrusion Detection &middot; 720,927 network flows &middot; 34 attack classes</div>
+      <button class="hero__pause" type="button" aria-pressed="false" aria-label="Pause the animation"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M3.5 2.5v7M8.5 2.5v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+      <aside class="hero__card" aria-label="Contact">
+        <img src="assets/img/arvinth.png" alt="Arvinth Srinivasasekar" width="88" height="88">
+        <div>
+          <p class="hero__card-name">Talk with Arvinth</p>
+          <p class="hero__card-role">AI engineer, works anywhere</p>
+          <a class="btn btn--primary" href="mailto:arvinthsrinivas@gmail.com">Email Arvinth<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
         </div>
-      </div>
-    </div>
+      </aside>
+    </div></div>
   </section>
 
-  <!-- DISSERTATION HIGHLIGHT -->
-  <section id="dissertation" class="section-light">
-    <div class="container">
-      <span class="section-label">MSc Dissertation &middot; 2025&ndash;2026</span>
-      <h2 class="section-heading">LLM Fine-Tuning for<br>IoT Intrusion Detection</h2>
-      <p class="section-sub">DistilBERT fine-tuned on 720,927 network flow records &mdash; a novel parser-free approach that treats tabular security data as natural language, with SHAP-based interpretability to explain every prediction.</p>
-
-      <div class="dissertation-grid">
-        <div class="shap-chart">
-          <div class="shap-title">SHAP Feature Importance</div>
-          <div class="shap-subtitle">Top drivers of attack classification predictions</div>
-          <div class="shap-bars" id="shapBars">
-            <div class="shap-row"><span class="shap-feature">Protocol type</span><div class="shap-bar-wrap"><div class="shap-bar-fill" style="--shap-w:84.7%"></div></div><span class="shap-val">0.847</span></div>
-            <div class="shap-row"><span class="shap-feature">Duration</span><div class="shap-bar-wrap"><div class="shap-bar-fill" style="--shap-w:72.3%"></div></div><span class="shap-val">0.723</span></div>
-            <div class="shap-row"><span class="shap-feature">Source bytes</span><div class="shap-bar-wrap"><div class="shap-bar-fill" style="--shap-w:69.1%"></div></div><span class="shap-val">0.691</span></div>
-            <div class="shap-row"><span class="shap-feature">Service</span><div class="shap-bar-wrap"><div class="shap-bar-fill" style="--shap-w:63.4%"></div></div><span class="shap-val">0.634</span></div>
-            <div class="shap-row"><span class="shap-feature">TCP flag</span><div class="shap-bar-wrap"><div class="shap-bar-fill" style="--shap-w:61.2%"></div></div><span class="shap-val">0.612</span></div>
-            <div class="shap-row"><span class="shap-feature">Destination bytes</span><div class="shap-bar-wrap"><div class="shap-bar-fill" style="--shap-w:57.8%"></div></div><span class="shap-val">0.578</span></div>
-            <div class="shap-row"><span class="shap-feature">Land flag</span><div class="shap-bar-wrap"><div class="shap-bar-fill" style="--shap-w:54.1%"></div></div><span class="shap-val">0.541</span></div>
-            <div class="shap-row"><span class="shap-feature">Wrong fragments</span><div class="shap-bar-wrap"><div class="shap-bar-fill" style="--shap-w:49.8%"></div></div><span class="shap-val">0.498</span></div>
-          </div>
+  <!-- APP-FRAME: CHONS whole, the coach console: the client list beside the open coach thread -->
+  <section class="section" id="chons" aria-labelledby="chons-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5">
+          <div class="section-head"><h2 id="chons-h">CHONS: clients, plans and an AI coach in one console</h2></div>
         </div>
-
-        <div class="dissertation-metrics">
-          <div class="metric-card">
-            <div class="metric-num">81.97%</div>
-            <div class="metric-name">Accuracy</div>
-            <div class="metric-detail">vs. 74% XGBoost baseline &mdash; 34-class</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-num">63.33%</div>
-            <div class="metric-name">Macro F1</div>
-            <div class="metric-detail">SMOTE-balanced rare attack classes</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-num">720K+</div>
-            <div class="metric-name">Records</div>
-            <div class="metric-detail">IoT network flows, parser-free NLP approach</div>
-          </div>
-          <div class="metric-card">
-            <div class="metric-num">Top 20</div>
-            <div class="metric-name">SHAP features</div>
-            <div class="metric-detail">Every prediction explained, not just ranked</div>
-          </div>
-          <div class="tech-used">
-            <div class="tech-label">Stack</div>
-            <div class="tech-tags">
-              <span>PyTorch</span>
-              <span>HuggingFace</span>
-              <span>DistilBERT</span>
-              <span>SHAP</span>
-              <span>XGBoost</span>
-              <span>SMOTE</span>
-              <span>Scikit-learn</span>
-            </div>
-          </div>
+        <div class="span-6 start-7">
+          <p>A fitness-coaching product for Tamil Nadu and the UK. FastAPI and MongoDB on Render; meals, targets and recovery are computed by a deterministic engine; a Qwen3 model on my own Mac writes the words, never the numbers.</p>
+          <p><a class="link" href="https://chons-api.onrender.com/readyz">See the live API status</a></p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="work" class="section-dark">
-    <div class="container">
-      <span class="section-label">Projects</span>
-      <h2 class="section-heading">Things I've built</h2>
-
-      <div class="projects-list">
-
-        <!-- Trading Engine -->
-        <div class="project-item reveal">
-          <div class="project-meta">
-            <span class="project-year">2026</span>
-            <span class="project-tag">Production ML</span>
-          </div>
-          <div class="project-body">
-            <h3>Autonomous AI Stock Trading Engine</h3>
-            <p>Chose a weighted soft-vote ensemble (XGBoost, LightGBM, Logistic Regression) over a single model to improve signal stability across 34 technical and fundamental features. Added a Market Regime Classifier specifically to suppress signals during high-volatility periods &mdash; reducing false positives where a raw accuracy metric would miss the problem. SHAP explainability on every prediction means no black-box decisions. Real-time VADER NLP sentiment pipeline via n8n feeds into the main signal stack. Inference served through FastAPI; PostgreSQL stores backtests; Docker makes it portable.</p>
-            <div class="project-pipeline">
-              <div class="pipeline-node">Market Data</div>
-              <div class="pipeline-arrow">&#8594;</div>
-              <div class="pipeline-node">Feature Eng.</div>
-              <div class="pipeline-arrow">&#8594;</div>
-              <div class="pipeline-node">XGB / LGB</div>
-              <div class="pipeline-arrow">&#8594;</div>
-              <div class="pipeline-node">SHAP</div>
-              <div class="pipeline-arrow">&#8594;</div>
-              <div class="pipeline-node">FastAPI</div>
-              <div class="pipeline-arrow">&#8594;</div>
-              <div class="pipeline-node accent-node">Signals</div>
+      <div class="ui app fill" role="img" aria-label="The CHONS coach console: the client list with today's check-ins beside one client's open thread with the AI coach" data-ui-pause-host>
+        <div class="app__pane app__pane--list">
+          <div class="ui ui-panel ui-win" data-ui="window" data-open="Check-in" data-work="Reviewing" data-done="Planned">
+            <div class="ui-win__bar">
+              <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ui-win__crumb"><img class="ui-brand" src="assets/img/chons-mark.svg" alt="">CHONS <i>/</i> <b>Clients</b></span>
+              <span class="ui-spacer"></span>
+              <span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Search</span><span class="ui-kbd">/</span></span>
             </div>
-            <div class="pipeline-branch">
-              <div class="pipeline-node">News Feed</div>
-              <div class="pipeline-arrow">&#8594;</div>
-              <div class="pipeline-node">VADER NLP</div>
-              <div class="pipeline-arrow">&#8594;</div>
-              <div class="pipeline-node">n8n</div>
-              <div class="pipeline-arrow">&#8599;</div>
-            </div>
-          </div>
-          <div class="project-tech">
-            <span>Python</span><span>XGBoost</span><span>LightGBM</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>n8n</span><span>SHAP</span>
-          </div>
-        </div>
-
-        <!-- Gesture / Voice -->
-        <div class="project-item reveal">
-          <div class="project-meta">
-            <span class="project-year">Dec 2023 &ndash; Apr 2024</span>
-            <span class="project-tag">Computer Vision &middot; NLP</span>
-          </div>
-          <div class="project-body">
-            <h3>Gesture &amp; Voice Recognition System</h3>
-            <p>Led a 4-member team to build a real-time gesture and voice recognition control system for accessibility applications. Combined computer vision (OpenCV) and NLP-based speech recognition to handle 50+ unique commands. Dataset augmentation, noise reduction, and hyperparameter tuning improved model responsiveness by 25%.</p>
-            <div class="project-results">
-              <div class="result-item">
-                <span class="result-num">92%</span>
-                <span class="result-desc">Real-time gesture accuracy</span>
-              </div>
-              <div class="result-item">
-                <span class="result-num">+25%</span>
-                <span class="result-desc">Response via augmentation</span>
-              </div>
-              <div class="result-item">
-                <span class="result-num">50+</span>
-                <span class="result-desc">Voice commands processed</span>
+            <div class="ui-win__body">
+              <nav class="ui-win__side" aria-hidden="true">
+                <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="6" r="2.5"/><path d="M3.5 13.5c.6-2.3 2.4-3.5 4.5-3.5s3.9 1.2 4.5 3.5"/></svg>Clients<em>24</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.5 9h3l1 1.5h3l1-1.5h3"/><path d="M2.5 9 4 3.5h8L13.5 9v3.5h-11z"/></svg>Check-ins<em>7</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Flagged<em>1</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Planned</span>
+                <span class="ui-win__label">Groups</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>Chennai</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>London</span>
+              </nav>
+              <div class="ui-win__main">
+                <div class="ui-win__cols" aria-hidden="true"><span>Client</span><span>Today</span><span>Status</span><span>Age</span></div>
+                <ul class="ui-win__rows">
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">NS</span><span class="ui-win__who">Nithya S.</span><span class="ui-win__sub">Logged 2 idli, sambar</span><span class="ui-win__st" data-st>Check-in</span><span class="ui-win__age">4m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">KR</span><span class="ui-win__who">Karthik R.</span><span class="ui-win__sub">Easy run 5.2 km, HRV 48</span><span class="ui-win__st" data-st>Check-in</span><span class="ui-win__age">9m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">MV</span><span class="ui-win__who">Meera V.</span><span class="ui-win__sub">Weigh-in 61.4 kg</span><span class="ui-win__st" data-st>Check-in</span><span class="ui-win__age">14m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">AN</span><span class="ui-win__who">Arjun N.</span><span class="ui-win__sub">Missed Push A, asks to move it</span><span class="ui-win__st is-you" data-st>Needs you</span><span class="ui-win__age">22m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">DK</span><span class="ui-win__who">Divya K.</span><span class="ui-win__sub">Sleep 6 h 10, readiness 64</span><span class="ui-win__st" data-st>Check-in</span><span class="ui-win__age">31m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">SP</span><span class="ui-win__who">Suresh P.</span><span class="ui-win__sub">Week 45 plan accepted</span><span class="ui-win__st is-done" data-st>Planned</span><span class="ui-win__age">40m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">LB</span><span class="ui-win__who">Lakshmi B.</span><span class="ui-win__sub">Photo: dosa, chutney</span><span class="ui-win__st" data-st>Check-in</span><span class="ui-win__age">48m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">RT</span><span class="ui-win__who">Rahul T.</span><span class="ui-win__sub">Recovery day</span><span class="ui-win__st is-done" data-st>Planned</span><span class="ui-win__age">1h</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">AM</span><span class="ui-win__who">Anitha M.</span><span class="ui-win__sub">Cycle day 3, lighter load</span><span class="ui-win__st is-done" data-st>Planned</span><span class="ui-win__age">1h</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">VS</span><span class="ui-win__who">Vignesh S.</span><span class="ui-win__sub">Garmin linked</span><span class="ui-win__st is-done" data-st>Planned</span><span class="ui-win__age">2h</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">HJ</span><span class="ui-win__who">Hari J.</span><span class="ui-win__sub">Weigh-in 78.9 kg</span><span class="ui-win__st is-done" data-st>Planned</span><span class="ui-win__age">3h</span></li>
+                </ul>
               </div>
             </div>
           </div>
-          <div class="project-tech">
-            <span>Python</span><span>TensorFlow</span><span>OpenCV</span><span>NLP</span><span>Speech Recognition</span>
-          </div>
         </div>
-
-        <!-- Agentic Job Hunter -->
-        <div class="project-item reveal">
-          <div class="project-meta">
-            <span class="project-year">2026</span>
-            <span class="project-tag">Agentic AI &middot; Automation</span>
-          </div>
-          <div class="project-body">
-            <h3>Agentic Job Hunter</h3>
-            <p>Built it for my own job search &mdash; then kept building. Runs at 9am daily via macOS launchd: Apify LinkedIn scraper + 50-employer career page scraper (Greenhouse, Lever, Ashby, Workday) &rarr; ATS keyword extraction &rarr; UK sponsor register check across 125,000 entries &rarr; recruiter enrichment &rarr; openpyxl workbook with conditional formatting. Zero cost, no LLM required for the daily run. A real tool with a real user.</p>
-            <div class="project-results">
-              <div class="result-item">
-                <span class="result-num">50+</span>
-                <span class="result-desc">Company pages scraped daily</span>
+        <div class="app__pane app__pane--open" data-ui-loop>
+          <div class="ui ui-panel ui-chat" data-ui="chat">
+            <div class="ui-head">
+              <span class="ui-agent" aria-hidden="true"></span>
+              <div class="ui-title">Coach</div>
+              <span class="ui-chat__online">Nithya S.</span>
+              <span class="ui-spacer"></span>
+              <span class="ui-chat__tool" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" transform="rotate(45 8 8)"/></svg></span>
+            </div>
+            <div class="ui-chat__body">
+              <div class="ui-chat__day">Today, 7:12</div>
+              <div class="ui-msg ui-msg--me" data-chat-q>
+                <span class="ui-msg__text">Had 2 idli and sambar. Fine before the run?</span>
               </div>
-              <div class="result-item">
-                <span class="result-num">125K</span>
-                <span class="result-desc">UK sponsor register entries</span>
+              <div class="ui-msg ui-msg--bot" data-chat-a>
+                <span class="ui-agent ui-msg__av" aria-hidden="true"></span>
+                <span class="ui-msg__col">
+                  <span class="ui-chat__typing" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="ui-chat__answer">About <b>191 kcal</b>, mostly carbs. Good before an easy 5 km. Drink water first: you were 400 ml short yesterday.</span>
+                  <span class="ui-chat__srcs">
+                    <span class="ui-chat__src"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M4 2.5h5l3 3v8H4z"/><path d="M9 2.5v3h3"/></svg>Food reference</span>
+                    <span class="ui-chat__src"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Today's plan</span>
+                  </span>
+                </span>
               </div>
-              <div class="result-item">
-                <span class="result-num">&pound;0</span>
-                <span class="result-desc">Daily running cost</span>
+              <div class="ui-msg ui-msg--me">
+                <span class="ui-msg__text">Can I swap Thursday's run for a walk?</span>
+              </div>
+              <div class="ui-msg ui-msg--bot">
+                <span class="ui-agent ui-msg__av" aria-hidden="true"></span>
+                <span class="ui-msg__col">
+                  <span class="ui-chat__answer">Yes. Your HRV is down 12% this week, so a 40-minute walk keeps the load where the plan wants it.</span>
+                  <span class="ui-chat__srcs">
+                    <span class="ui-chat__src"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2 10l3-4 3 3 3-5 2 3"/></svg>Recovery, rMSSD 48 ms</span>
+                  </span>
+                </span>
+              </div>
+              <div class="ui-msg ui-msg--me">
+                <span class="ui-msg__text">And dinner?</span>
+              </div>
+              <div class="ui-msg ui-msg--bot">
+                <span class="ui-agent ui-msg__av" aria-hidden="true"></span>
+                <span class="ui-msg__col">
+                  <span class="ui-chat__answer">Protein is 12 g short. 150 g curd with the rice gets you there.</span>
+                </span>
               </div>
             </div>
-          </div>
-          <div class="project-tech">
-            <span>Python</span><span>BeautifulSoup</span><span>Apify</span><span>openpyxl</span><span>macOS launchd</span>
-          </div>
-        </div>
-
-        <!-- Small grid: 3 smaller projects -->
-        <div class="projects-small-grid">
-          <div class="project-small reveal">
-            <div class="project-small-header">
-              <span class="project-year">Aug &ndash; Dec 2024</span>
-              <span class="project-tag">Healthcare ML</span>
+            <div class="ui-chat__input">
+              <span class="ui-chat__ph">Write a message</span>
+              <span class="ui-chat__send" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3.5M3.8 7.5 8 3.3l4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
             </div>
-            <h4>Diabetes Risk ANN</h4>
-            <p>ANN achieving 87% prediction accuracy on 10,000+ patient records. Feature selection and normalisation pipelines improved over baseline by 15%.</p>
-            <div class="project-tech"><span>TensorFlow</span><span>Scikit-learn</span></div>
-          </div>
-          <div class="project-small reveal">
-            <div class="project-small-header">
-              <span class="project-year">Dec 2024 &ndash; Mar 2025</span>
-              <span class="project-tag">Time Series</span>
-            </div>
-            <h4>Solar Forecasting Ensemble</h4>
-            <p>Stacking ensemble (GRNN, ENN, BPN) for solar power generation. 95% accuracy over 3 years of data; 18% improvement over single-model baselines.</p>
-            <div class="project-tech"><span>Python</span><span>MATLAB</span></div>
-          </div>
-          <div class="project-small reveal">
-            <div class="project-small-header">
-              <span class="project-year">Nov 2024</span>
-              <span class="project-tag">Blockchain</span>
-            </div>
-            <h4>Blockchain Voting System</h4>
-            <p>Tamper-proof election prototype on Ethereum testnet. 20% transaction time reduction via smart contract optimisation. Presented at Tamil Nadu Government Academic Conference.</p>
-            <div class="project-tech"><span>Ethereum</span><span>Smart Contracts</span></div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- STACK -->
-  <section id="stack" class="section-light">
-    <div class="container">
-      <span class="section-label">Technical Stack</span>
-      <h2 class="section-heading">What I work with</h2>
-
-      <div class="stack-grid">
-        <div class="stack-group">
-          <div class="stack-group-label">ML &amp; AI</div>
-          <div class="stack-tags">
-            <span class="stack-tag tier-1">PyTorch</span>
-            <span class="stack-tag tier-1">HuggingFace Transformers</span>
-            <span class="stack-tag tier-1">XGBoost</span>
-            <span class="stack-tag tier-1">LightGBM</span>
-            <span class="stack-tag tier-2">TensorFlow</span>
-            <span class="stack-tag tier-2">Scikit-learn</span>
-            <span class="stack-tag tier-2">SHAP</span>
-            <span class="stack-tag tier-2">LangChain</span>
-            <span class="stack-tag tier-2">RAG</span>
-            <span class="stack-tag tier-2">OpenAI API</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <div class="stack-group-label">Engineering</div>
-          <div class="stack-tags">
-            <span class="stack-tag tier-1">Python</span>
-            <span class="stack-tag tier-1">FastAPI</span>
-            <span class="stack-tag tier-1">Docker</span>
-            <span class="stack-tag tier-2">PostgreSQL</span>
-            <span class="stack-tag tier-2">REST APIs</span>
-            <span class="stack-tag tier-2">n8n</span>
-            <span class="stack-tag tier-2">MCP</span>
-            <span class="stack-tag tier-2">Git</span>
-            <span class="stack-tag tier-2">Postman</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <div class="stack-group-label">Cloud &amp; Data</div>
-          <div class="stack-tags">
-            <span class="stack-tag tier-1">Azure</span>
-            <span class="stack-tag tier-2">Azure ML</span>
-            <span class="stack-tag tier-2">AWS</span>
-            <span class="stack-tag tier-2">GCP</span>
-            <span class="stack-tag tier-2">Apache Spark</span>
-            <span class="stack-tag tier-2">SQL</span>
-            <span class="stack-tag tier-2">Power BI</span>
-            <span class="stack-tag tier-2">Pandas &amp; NumPy</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT / TIMELINE -->
-  <section id="about" class="section-dark">
-    <div class="container">
-      <span class="section-label">Background</span>
-      <h2 class="section-heading">The journey</h2>
-
-      <div class="timeline">
-        <div class="tl-item reveal">
-          <div class="tl-left">
-            <div class="tl-year">2025&ndash;2026</div>
-            <div class="tl-org">King's College London</div>
-          </div>
-          <div class="tl-dot"></div>
-          <div class="tl-right">
-            <span class="tl-badge">Education</span>
-            <h4>MSc Data Science</h4>
-            <p>Advanced machine learning, big data analytics, statistical modelling. Dissertation: LLM fine-tuning for large-scale IoT intrusion detection. London, UK.</p>
-          </div>
+  <!-- BIG SCENE: parts-lock-into-the-whole. The plan screen of CHONS assembles from its panels. -->
+  <section class="sc" id="engine" data-big-scene="parts-lock-into-the-whole" data-big-scene-opts='{"hold":1}' style="--h: 1" aria-labelledby="pl-h">
+    <div class="sc__stage">
+      <p class="pl__word" aria-hidden="true">2,140</p>
+      <div class="pl__ui" data-ui role="img" aria-label="The CHONS plan screen for one client: the week at the left, today's targets with their bars in the middle, recovery and the coach's note at the right">
+        <div class="pl__panel pl__bar">
+          <span class="cx-brand"><img src="assets/img/chons-mark.svg" alt="">CHONS</span>
+          <span class="cx-tabs"><b>Plan</b><span>Food</span><span>Recovery</span><span>Coach</span></span>
+          <span class="cx-client"><span class="cx-av">NS</span><span>Nithya S.</span></span>
         </div>
-        <div class="tl-item reveal">
-          <div class="tl-left">
-            <div class="tl-year">Nov&ndash;Dec 2023</div>
-            <div class="tl-org">Arus Info Pvt Ltd</div>
-          </div>
-          <div class="tl-dot"></div>
-          <div class="tl-right">
-            <span class="tl-badge">Experience</span>
-            <h4>Data Analytics Intern &middot; Bangalore</h4>
-            <p>Automated 5+ reporting workflows in Power BI and Excel, cutting processing time by 30%. VBA and Python scripts reduced data entry by 40% across a 5-member analytics team.</p>
-          </div>
+        <div class="pl__panel pl__side">
+          <p class="cx-label">Week 45</p>
+          <div class="cx-day"><span>Mon</span><b>Push A</b></div>
+          <div class="cx-day is-on"><span>Tue</span><b>Easy run</b></div>
+          <div class="cx-day"><span>Wed</span><b>Pull A</b></div>
+          <div class="cx-day"><span>Thu</span><b>Walk 40 min</b></div>
+          <div class="cx-day"><span>Fri</span><b>Legs</b></div>
+          <div class="cx-day"><span>Sat</span><b>Long run</b></div>
+          <div class="cx-day"><span>Sun</span><b>Rest</b></div>
         </div>
-        <div class="tl-item reveal">
-          <div class="tl-left">
-            <div class="tl-year">2021&ndash;2025</div>
-            <div class="tl-org">VIT Vellore</div>
-          </div>
-          <div class="tl-dot"></div>
-          <div class="tl-right">
-            <span class="tl-badge">Education</span>
-            <h4>B.Tech Computer Science &amp; Engineering (IoT)</h4>
-            <p>CGPA: 8.35/10.0. Foundation in AI/ML, neural networks, data systems, and IoT. Best Presenter Award at NTU Singapore, 2023.</p>
+        <div class="pl__panel pl__main">
+          <p class="pl__title">Target <span class="pl__title-word">2,140</span> kcal<small>Tuesday, easy run</small></p>
+          <div class="cx-row"><span>Protein</span><span class="cx-bar" data-layer="1"><i style="--w: 91%" data-ink="x"></i></span><span class="cx-val">118 <small>/ 130 g</small></span></div>
+          <div class="cx-row"><span>Carbs</span><span class="cx-bar" data-layer="1"><i style="--w: 98%" data-ink="x" class="is-accent"></i></span><span class="cx-val">262 <small>/ 268 g</small></span></div>
+          <div class="cx-row"><span>Fat</span><span class="cx-bar" data-layer="1"><i style="--w: 80%" data-ink="x"></i></span><span class="cx-val">51 <small>/ 64 g</small></span></div>
+          <div class="cx-row"><span>Water</span><span class="cx-bar" data-layer="1"><i style="--w: 60%" data-ink="x"></i></span><span class="cx-val">1.5 <small>/ 2.5 l</small></span></div>
+          <div class="cx-row"><span>Steps</span><span class="cx-bar" data-layer="1"><i style="--w: 82%" data-ink="x"></i></span><span class="cx-val">7,420 <small>/ 9,000</small></span></div>
+          <p class="cx-why" data-layer="2">Protein is low because lunch was rice-heavy. 150 g curd at dinner closes the gap.<span class="cx-lang"><b>EN</b><span>தமிழ்</span></span></p>
+        </div>
+        <div class="pl__panel pl__insp">
+          <p class="cx-h">Recovery, from the watch</p>
+          <div class="cx-kv"><span>HRV, rMSSD</span><b>48 ms <span class="is-down">−12%</span></b></div>
+          <div class="cx-kv"><span>Sleep</span><b>6 h 50</b></div>
+          <div class="cx-kv"><span>Resting HR</span><b>58</b></div>
+          <div class="cx-kv"><span>Readiness</span><b>72</b></div>
+          <span class="cx-chip" data-layer="1">Keep the plan</span>
+          <div class="cx-note" data-layer="3">
+            <div class="cx-who"><span class="cx-av">C</span>Coach, 06:40</div>
+            Swap Thursday's run for a walk. Load stays in range.
           </div>
         </div>
       </div>
-
-      <div class="certs-row">
-        <div class="cert-item reveal">
-          <div class="cert-org">National University of Singapore</div>
-          <div class="cert-name">AI-Powered Business Analytics</div>
-          <div class="cert-date">Jul 2023</div>
-        </div>
-        <div class="cert-item reveal">
-          <div class="cert-org">Nanyang Technological University</div>
-          <div class="cert-name">Introduction to Artificial Intelligence</div>
-          <div class="cert-date">Mar 2023</div>
-        </div>
-        <div class="cert-item reveal">
-          <div class="cert-org">IBM</div>
-          <div class="cert-name">Data Analytics Externship</div>
-          <div class="cert-date">Dec 2022</div>
-        </div>
+      <div class="pl__spec">
+        <h2 id="pl-h">The plan engine behind CHONS</h2>
+        <dl>
+          <div><dt>API</dt><dd>FastAPI, MongoDB Atlas, Render</dd></div>
+          <div><dt>Model service</dt><dd>Qwen3 8B on a Mac, Azure fallback</dd></div>
+          <div><dt>Clients</dt><dd>iPhone, Android, Apple Watch, Wear OS</dd></div>
+          <div><dt>Food reference</dt><dd>13,032 foods, 355 recipes</dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="section-light">
-    <div class="container">
-      <span class="section-label">Contact</span>
-      <h2 class="section-heading">Let's talk</h2>
+  <!-- PINNED CHAPTERS: how the coach answers, in three steps -->
+  <section class="section" id="coach" data-moment="pinned-chapters" style="--h: 2" aria-labelledby="coach-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <div class="section-head"><h2 id="coach-h">The coach's reply in 3 steps</h2></div>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Qwen3 safety screen on every message</h3>
+            <p>A Qwen3-1.7B classifier trained on Tamil, Tanglish and English flags an emergency before any reply is written. 100% recall on five held-out sets.</p>
+            <figure class="mo-pc__visual"><div class="pcv" role="img" aria-label="The safety screen: a Tamil message marked as an emergency, with the helpline shown instead of coaching">
+              <div class="ui ui-panel">
+                <div class="cx-body"><div class="cx-head"><span class="ui-agent" aria-hidden="true"></span>Safety screen<span class="ui-chip ui-chip--accent">Flagged</span></div>
+                  <p class="cx-ta">நெஞ்சு வலிக்குது, மூச்சு வாங்குது</p></div>
+                <div class="cx-body"><div class="cx-kv"><span>Classifier</span><b>emergency, 0.97</b></div><div class="cx-kv"><span>Rules</span><b>chest pain, Tamil</b></div><div class="cx-kv"><span>Reply</span><b>Helpline, no coaching</b></div></div>
+              </div>
+            </div></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Meal reading from 13,032 foods</h3>
+            <p>Rules and the food reference turn "2 idli, sambar" into grams and kilocalories. The engine does the arithmetic; the model is never asked to.</p>
+            <figure class="mo-pc__visual"><div class="pcv" role="img" aria-label="The meal reading: two idli and sambar resolved to grams and kilocalories from the food reference">
+              <div class="ui ui-panel">
+                <div class="cx-body"><div class="cx-head"><span class="ui-agent" aria-hidden="true"></span>Meal reading<span class="ui-chip ui-chip--plain">Food reference</span></div>
+                  <p>"2 idli and sambar"</p></div>
+                <div class="cx-body"><div class="cx-kv"><span>Idli, 2 × 58 g</span><b>116 kcal</b></div><div class="cx-kv"><span>Sambar, 150 ml</span><b>75 kcal</b></div><div class="cx-kv"><span>Protein</span><b>7.4 g</b></div><div class="cx-kv"><span>Total</span><b>191 kcal</b></div></div>
+              </div>
+            </div></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Reply guard on Qwen3's figures</h3>
+            <p>Qwen3 8B on my Mac narrates the plan in English or Tamil. A guard rejects any figure the engine did not compute, and an Azure VM takes over when the Mac is off.</p>
+            <figure class="mo-pc__visual"><div class="pcv" role="img" aria-label="The reply guard: a draft with a wrong figure struck out and the engine's figure put in its place">
+              <div class="ui ui-panel">
+                <div class="cx-body"><div class="cx-head"><span class="ui-agent" aria-hidden="true"></span>Reply guard<span class="ui-chip ui-chip--ink">1 figure replaced</span></div>
+                  <p>About <span class="cx-strike">210 kcal</span> <span class="cx-fix">191 kcal</span>, mostly carbs. Good before an easy 5 km.</p></div>
+                <div class="cx-body"><div class="cx-kv"><span>Model</span><b>qwen3:8b, Mac</b></div><div class="cx-kv"><span>Fallback</span><b>qwen3:1.7b, Azure</b></div><div class="cx-kv"><span>Reply time</span><b>2.8 s</b></div></div>
+              </div>
+            </div></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
 
-      <div class="contact-layout">
-        <div class="contact-main">
-          <p class="contact-intro">I'm looking for London-based AI/ML/Data roles starting mid-2026. If you have a role or just want to connect, reach out directly.</p>
-
-          <div class="contact-links-row">
-            <a href="mailto:arvinthsrinivas@gmail.com" class="contact-link-item">
-              <div class="contact-link-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
-                </svg>
-              </div>
-              <div>
-                <div class="contact-link-title">Email</div>
-                <div class="contact-link-val">arvinthsrinivas@gmail.com</div>
-              </div>
-            </a>
-            <a href="https://www.linkedin.com/in/arvinthsrinivas" target="_blank" rel="noopener" class="contact-link-item">
-              <div class="contact-link-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                </svg>
-              </div>
-              <div>
-                <div class="contact-link-title">LinkedIn</div>
-                <div class="contact-link-val">linkedin.com/in/arvinthsrinivas</div>
-              </div>
-            </a>
-            <a href="https://github.com/Arvinth16" target="_blank" rel="noopener" class="contact-link-item">
-              <div class="contact-link-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                </svg>
-              </div>
-              <div>
-                <div class="contact-link-title">GitHub</div>
-                <div class="contact-link-val">github.com/Arvinth16</div>
-              </div>
-            </a>
-          </div>
+  <!-- BENTO: the other systems, one lead (the job agent) and four small -->
+  <section class="section" id="work" style="--hm: 2" aria-labelledby="work-h">
+    <div class="wrap">
+        <div class="section-head"><h2 id="work-h">2 AI systems I run every day. <span class="muted">Both on my own machines.</span></h2></div>
+        <div class="grid">
+          <article class="card card--row span-8">
+            <h3><a class="link" href="https://github.com/Arvinth16/agentic-job-hunter">Finds London ML jobs every morning</a></h3>
+            <p>Agentic Job Hunter scrapes 77 career pages in under 20 seconds with asyncio, scores 200 or more listings a day with SBERT and a cross-encoder, checks 125,000 sponsor-register rows and writes the Excel tracker at 9 am.</p>
+            <div class="panel panel--flush">
+              <div class="stage"><div class="at-corner fit" style="--fit-max: 760px; --ax: 40px; --ay: 40px; --ay-sm: 16px" data-ui-loop>
+                <div class="ui ui-panel ui-pipe" data-ui="pipeline-board">
+                  <div class="ui-pipe__head">
+                    <svg class="ui-icon ui-pipe__branch" viewBox="0 0 16 16" aria-hidden="true"><circle cx="4.5" cy="3.5" r="1.5"/><circle cx="4.5" cy="12.5" r="1.5"/><circle cx="11.5" cy="5" r="1.5"/><path d="M4.5 5v6M11.5 6.5c0 2.6-2.2 3.6-5.6 4.6"/></svg>
+                    <span class="ui-pipe__repo">agentic-job-hunter</span><i class="ui-pipe__slash">/</i><code class="ui-pipe__ref">main</code>
+                    <span class="ui-pipe__run">9:00 run</span>
+                    <span class="ui-spacer"></span>
+                    <span class="ui-pipe__total"><svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8.5" r="5.5"/><path d="M8 5.5v3l2 1.25M6.5 1.75h3"/></svg><span data-pipe-total>19s</span></span>
+                    <span class="ui-chip ui-chip--ink ui-chip--live ui-pipe__chip" data-pipe-chip data-done="38 jobs">Running</span>
+                  </div>
+                  <div class="ui-pipe__commit">
+                    <span class="ui-avatar" data-tone="2">AS</span>
+                    <span class="ui-pipe__msg">Add Ashby boards</span>
+                    <code class="ui-pipe__sha">7f2a9c1</code>
+                    <button class="ui-btn ui-btn--ghost ui-btn--sm ui-pipe__btn" type="button" tabindex="-1" data-pipe-btn data-done="Open tracker">Cancel</button>
+                  </div>
+                  <ol class="ui-pipe__steps">
+                    <li class="ui-pipe__step is-done" data-step="scrape"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="python" src="assets/icons/python.svg" alt=""></span><span class="ui-pipe__nm">Scrape</span></span><code class="ui-pipe__cmd">77 ATS pages, asyncio</code><span class="ui-pipe__time" data-time>14s</span><span class="ui-pipe__bar"><i></i></span></li>
+                    <li class="ui-pipe__step is-done" data-step="dedup"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="hugging-face" src="assets/icons/hugging-face.svg" alt=""></span><span class="ui-pipe__nm">Dedup</span></span><code class="ui-pipe__cmd">SBERT, cosine 0.93</code><span class="ui-pipe__time" data-time>2s</span><span class="ui-pipe__bar"><i></i></span></li>
+                    <li class="ui-pipe__step is-run" data-step="score" style="--k:0.5"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="scikitlearn" src="assets/icons/scikitlearn.svg" alt=""></span><span class="ui-pipe__nm">Score</span></span><code class="ui-pipe__cmd">cross-encoder, top 30</code><span class="ui-pipe__time" data-time="3s">1s</span><span class="ui-pipe__bar"><i></i></span></li>
+                    <li class="ui-pipe__step" data-step="sponsors"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="sqlite" src="assets/icons/sqlite.svg" alt=""></span><span class="ui-pipe__nm">Visas</span></span><code class="ui-pipe__cmd">125,000 register rows</code><span class="ui-pipe__time" data-time="1s">Queued</span><span class="ui-pipe__bar"><i></i></span></li>
+                    <li class="ui-pipe__step" data-step="workbook"><span class="ui-pipe__ico"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-pipe__name"><span class="ui-pipe__tool" aria-hidden="true"><img data-icon="xlsx" src="assets/icons/xlsx.svg" alt=""></span><span class="ui-pipe__nm">Excel</span></span><code class="ui-pipe__cmd">openpyxl, 3 sheets</code><span class="ui-pipe__time" data-time="2s">Queued</span><span class="ui-pipe__bar"><i></i></span></li>
+                  </ol>
+                  <div class="ui-pipe__log" aria-hidden="true">
+                    <span class="ui-pipe__line" data-step="scrape"><b>$</b>python -m pipeline scrape --ats all</span>
+                    <span class="ui-pipe__line" data-step="scrape">77 boards fetched in 14.2s (semaphore 12)</span>
+                    <span class="ui-pipe__line" data-step="scrape">214 listings, 61 new since yesterday</span>
+                    <span class="ui-pipe__line" data-step="dedup"><b>$</b>python -m pipeline dedup --threshold 0.93</span>
+                    <span class="ui-pipe__line" data-step="dedup">all-MiniLM-L6-v2 loaded from cache</span>
+                    <span class="ui-pipe__line" data-step="dedup">18 duplicates merged, 196 remain</span>
+                    <span class="ui-pipe__line is-on" data-step="score"><b>$</b>python -m pipeline score --rerank 30</span>
+                    <span class="ui-pipe__line is-on" data-step="score">keyword score, 12 categories: done</span>
+                    <span class="ui-pipe__line is-on" data-step="score">ms-marco-MiniLM-L-6-v2 reranking top 30</span>
+                    <span class="ui-pipe__line" data-step="sponsors"><b>$</b>python -m pipeline sponsors</span>
+                    <span class="ui-pipe__line" data-step="sponsors">125,000 register rows, 41 of 196 matched</span>
+                    <span class="ui-pipe__line" data-step="workbook"><b>$</b>python -m pipeline workbook</span>
+                    <span class="ui-pipe__line" data-step="workbook">Dashboard, Today's Pull, Master Tracker written</span>
+                    <span class="ui-pipe__line" data-step="workbook">38 jobs over 55% fit today</span>
+                  </div>
+                </div>
+              </div></div>
+            </div>
+          </article>
+          <article class="card card--row span-4">
+            <h3>Speaks Sourashtra in your own voice</h3>
+            <p>Whisper, Qwen3-4B with a Colab-trained LoRA and IndicF5 voice cloning, all on my own Mac and server. 17,900 words, no third-party AI API.</p>
+            <div class="panel panel--flush">
+              <div class="stage stage--fade-b"><div class="at-rise to-edge fit" style="--fit-max: 264px; --ax: max(24px, 50% - 132px); --ay: 32px; --ay-sm: 16px">
+                <div class="ui ui-panel ui-voice" data-ui="voice" data-ui-opts='{"orb": false}'>
+                  <div class="ui-voice__top">
+                    <span class="ui-chip ui-chip--ink">Listening</span>
+                    <span class="ui-spacer"></span>
+                    <span class="ui-voice__time" data-voice-time>00:42</span>
+                  </div>
+                  <div class="ui-voice__orb" data-voice-orb></div>
+                  <div class="ui-voice__who"><span class="ui-voice__name">Sourashtra Voice</span><span class="ui-voice__with">Madurai slang</span></div>
+                  <div class="ui-voice__cap" data-voice-cap>தௌ4ரா பொங்க3ல் அவ்ரெதெங்கா3 விஶேஷுயொ.</div>
+                  <div class="ui-voice__bar">
+                    <span class="ui-voice__btn" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><rect x="6" y="2" width="4" height="8" rx="2"/><path d="M3.5 8a4.5 4.5 0 0 0 9 0M8 12.5V14"/></svg></span>
+                    <span class="ui-voice__wave" aria-hidden="true"><i style="--h:4"></i><i style="--h:7"></i><i style="--h:12"></i><i style="--h:9"></i><i style="--h:16"></i><i style="--h:11"></i><i style="--h:20"></i><i style="--h:14"></i><i style="--h:8"></i><i style="--h:17"></i><i style="--h:12"></i><i style="--h:6"></i><i style="--h:10"></i><i style="--h:18"></i><i style="--h:13"></i><i style="--h:7"></i><i style="--h:15"></i><i style="--h:9"></i><i style="--h:5"></i><i style="--h:11"></i><i style="--h:7"></i><i style="--h:4"></i></span>
+                    <span class="ui-voice__btn ui-voice__end" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.2 9.6c3.4-2.6 8.2-2.6 11.6 0l-1.1 1.9-2.5-.9V8.9a7.5 7.5 0 0 0-4.4 0v1.7l-2.5.9z"/></svg></span>
+                  </div>
+                </div>
+              </div></div>
+            </div>
+          </article>
         </div>
+    </div>
+  </section>
 
-        <div class="visa-card reveal">
-          <div class="visa-card-inner">
-            <div class="visa-label">Availability</div>
-            <div class="visa-main">UK-based<br><span class="visa-date">No sponsorship required</span></div>
-            <div class="visa-detail">Graduate Route visa from September 2026 &mdash; 2 years full-time work rights. No cost or paperwork for the employer.</div>
-            <div class="visa-current">Currently: MSc Data Science &middot; King's College London &middot; London, UK</div>
+  <section class="section" id="more" style="--hm: 2" aria-labelledby="more-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="more-h">3 smaller projects. <span class="muted">Code on GitHub where it is mine to share.</span></h2></div>
+      <div class="grid">
+        <article class="card card--row span-4">
+          <h3><a class="link" href="https://github.com/shiyu-coder/Kronos">Backtests Kronos on UK stocks</a></h3>
+          <p>£1,000 became £1,163 in a year against £1,189 in the index. The dashboard shows that verdict, not a buy signal.</p>
+          <div class="panel panel--flush">
+            <div class="stage stage--fade-b"><div class="at-corner" style="--ax: 24px; --ay: 40px; --ay-sm: 16px">
+              <div class="ui ui-panel ui-stat" data-ui="stat" data-from="1000" data-to="1163" data-prefix="£" data-values="1000,1012,998,1040,1071,1055,1098,1120,1084,1131,1152,1139,1170,1163" data-prev="1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000,1000">
+                <div class="ui-stat__head">
+                  <div class="ui-stat__top">
+                    <span class="ui-stat__label">Kronos top-8, paper portfolio</span>
+                    <span class="ui-stat__range">12 months<svg class="ui-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 6.5 3.5 3.5 3.5-3.5"/></svg></span>
+                  </div>
+                  <div class="ui-stat__line">
+                    <span class="ui-stat__num" data-stat-num>£1,163</span>
+                    <span class="ui-chip ui-chip--plain ui-stat__delta">£26 under the index</span>
+                    <span class="ui-stat__sub">from £1,000</span>
+                  </div>
+                </div>
+                <div class="ui-stat__chart">
+                  <svg class="ui-stat__svg" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+                    <path class="ui-stat__grid" d="M0 30.5H400M0 60.5H400M0 90.5H400"/>
+                    <path class="ui-stat__cover" fill-rule="evenodd" d=""/>
+                    <g class="ui-stat__bars"><rect rx="3" x="0.00" y="49.04" width="21.14" height="70.96"/><rect rx="3" x="29.14" y="40.86" width="21.14" height="79.14"/><rect rx="3" x="58.29" y="44.95" width="21.14" height="75.05"/><rect rx="3" x="87.43" y="36.76" width="21.14" height="83.24"/><rect rx="3" x="116.57" y="42.22" width="21.14" height="77.78"/><rect rx="3" x="145.71" y="34.04" width="21.14" height="85.96"/><rect rx="3" x="174.86" y="38.13" width="21.14" height="81.87"/><rect rx="3" x="204.00" y="29.94" width="21.14" height="90.06"/><rect rx="3" x="233.14" y="35.40" width="21.14" height="84.60"/><rect rx="3" x="262.29" y="25.85" width="21.14" height="94.15"/><rect rx="3" x="291.43" y="31.31" width="21.14" height="88.69"/><rect rx="3" x="320.57" y="23.12" width="21.14" height="96.88"/><rect rx="3" x="349.71" y="27.21" width="21.14" height="92.79"/><rect rx="3" x="378.86" y="16.30" width="21.14" height="103.70"/></g>
+                  </svg>
+                  <div class="ui-stat__axis" aria-hidden="true"><span>Oct 2025</span><span>Mar 2026</span><span>Sep 2026</span></div>
+                </div>
+              </div>
+            </div></div>
           </div>
-        </div>
+        </article>
+        <article class="card card--row span-4">
+          <h3><a class="link" href="https://github.com/Arvinth16/stock-market-analysis">Ranks Indian equities with an ensemble</a></h3>
+          <p>XGBoost, LightGBM and logistic regression over 34 features, with SHAP on every call, served by FastAPI and an MCP server.</p>
+          <div class="panel panel--flush">
+            <div class="stage"><div class="at-rise fit" style="--fit-max: 440px; --ax: 24px; --ay: 32px; --ay-sm: 16px">
+              <div class="ui ui-panel ui-term" data-ui="terminal-run">
+                <div class="ui-term__head">
+                  <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="ui-term__title">stock-market-analysis</span>
+                  <span class="ui-meta">zsh</span>
+                  <span class="ui-spacer"></span>
+                  <span class="ui-chip ui-chip--plain ui-term__branch"><svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="3.5" r="1.5"/><circle cx="5" cy="12.5" r="1.5"/><circle cx="11" cy="5.5" r="1.5"/><path d="M5 5v6M11 7c0 2.6-6 1.8-6 4"/></svg>main</span>
+                </div>
+                <div class="ui-term__screen" data-term-screen>
+                  <div class="ui-term__track" data-term-track>
+                    <div class="ui-term__ln ui-term__cmd"><span class="ui-term__cwd">~/<span class="ui-term__up">ideas/</span>stocks</span><span class="ui-term__sig">$</span><span class="ui-term__typed" data-term-cmd>pytest -q tests</span></div>
+                    <div class="ui-term__ln ui-term__meter" data-term-out data-term-meter><span class="ui-term__bar" style="--p:1"><i></i></span><span class="ui-term__count" data-term-count>3 of 3 files</span></div>
+                    <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">tests/test_features.py</span><span class="ui-term__n">42 tests</span><span class="ui-term__t">1.1s</span></div>
+                    <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">tests/test_regime.py</span><span class="ui-term__n">18 tests</span><span class="ui-term__t">640ms</span></div>
+                    <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">tests/test_scoring.py</span><span class="ui-term__n">27 tests</span><span class="ui-term__t">2.3s</span></div>
+                                        <div class="ui-term__ln ui-term__gap" data-term-out aria-hidden="true"></div>
+                                        <div class="ui-term__ln ui-term__sum" data-term-out><span class="ui-term__key">Tests</span><span class="ui-term__val">87 passed</span><span class="ui-term__dim">(87)</span></div>
+                    <div class="ui-term__ln ui-term__done" data-term-out data-term-done><span class="ui-term__ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.3 2.4 2.4 4.6-5"/></svg></span><b>Done</b><span class="ui-term__dim">in 4.46s</span></div>
+                    <div class="ui-term__ln ui-term__cmd" data-term-next><span class="ui-term__cwd">~/<span class="ui-term__up">ideas/</span>stocks</span><span class="ui-term__sig">$</span><span class="ui-term__typed"></span><i class="ui-term__caret" aria-hidden="true"></i></div>
+                  </div>
+                </div>
+              </div>
+            </div></div>
+          </div>
+        </article>
+        <article class="card card--row span-4">
+          <h3><a class="link" href="https://github.com/Arvinth16/rho-bank-a2a-agent">Answers bank customers over A2A</a></h3>
+          <p>Two agents for the A2A hackathon, the customer's and the bank's, with Redis RAG over the bank's policy base.</p>
+          <div class="panel panel--flush">
+            <div class="stage stage--fade-b"><div class="at-rise to-edge fit" style="--fit-max: 400px; --ax: max(24px, 50% - 200px); --ay: 40px; --ay-sm: 16px">
+              <div class="ui ui-panel ui-chat" data-ui="chat">
+                <div class="ui-head"><span class="ui-agent" aria-hidden="true"></span><div class="ui-title">Rho-Bank service agent</div><span class="ui-spacer"></span></div>
+                <div class="ui-chat__body">
+                  <div class="ui-chat__day">A2A, context 4f1c</div>
+                  <div class="ui-msg ui-msg--me" data-chat-q><span class="ui-msg__text">My client was charged twice for one card payment.</span></div>
+                  <div class="ui-msg ui-msg--bot" data-chat-a>
+                    <span class="ui-agent ui-msg__av" aria-hidden="true"></span>
+                    <span class="ui-msg__col">
+                      <span class="ui-chat__typing" aria-hidden="true"><i></i><i></i><i></i></span>
+                      <span class="ui-chat__answer">A duplicate card charge is refunded <b>within 5 working days</b> once the dispute is opened. I have opened it.</span>
+                      <span class="ui-chat__srcs"><span class="ui-chat__src"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M4 2.5h5l3 3v8H4z"/><path d="M9 2.5v3h3"/></svg>Policy base, disputes</span></span>
+                    </span>
+                  </div>
+                </div>
+                <div class="ui-chat__input"><span class="ui-chat__ph">Write a message</span><span class="ui-chat__send" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M8 13V3.5M3.8 7.5 8 3.3l4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+              </div>
+            </div></div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer id="footer">
-    <div class="footer-container">
-      <span class="footer-copy">&copy; 2026 Arvinth Srinivasasekar</span>
-      <span class="footer-tagline">Built without templates.</span>
-      <div class="footer-links">
-        <a href="mailto:arvinthsrinivas@gmail.com">Email</a>
-        <a href="https://www.linkedin.com/in/arvinthsrinivas" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/Arvinth16" target="_blank" rel="noopener">GitHub</a>
+  <!-- RESEARCH: the dissertation; the same attention head from above, then the proof figures (counter-rolls) -->
+  <section class="section" id="research" aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5">
+          <div class="section-head"><h2 id="research-h">DistilBERT for IoT intrusion detection</h2></div>
+          <p class="t-lead">My MSc dissertation at King's College London reads network flows as text. Each flow becomes a sentence, DistilBERT is fine-tuned to name the attack, and SHAP explains every prediction over the top 20 features.</p>
+          <p><a class="link" href="https://github.com/Arvinth16">See the code on GitHub</a></p>
+        </div>
+        <div class="frame frame--lit span-6 start-7" data-product="assets/objects/product-render/specs/attention-head.json" data-product-place="stage" data-product-view="top" data-product-mode="image" aria-label="One attention head of the fine-tuned model seen from above: eighty columns in a grid, the diagonal and the first token tallest"></div>
+      </div>
+      <div class="grid proof" data-moment="counter-rolls">
+        <div class="span-4"><p class="t-stat">720,927</p><p class="t-small muted">network flows in the training set</p></div>
+        <div class="span-4"><p class="t-stat">34</p><p class="t-small muted">attack classes, rare ones balanced with SMOTE</p></div>
+        <div class="span-4"><p class="t-stat">81.97%</p><p class="t-small muted">accuracy, against 74% for the XGBoost baseline</p></div>
       </div>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js"></script>
+  <!-- FAQ: what recruiters ask first; the tools as their real marks -->
+  <section class="section" id="questions" aria-labelledby="questions-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head"><h2 id="questions-h">Questions</h2></div>
+        <p>What hiring managers ask first.</p>
+        <p><a class="link" href="mailto:arvinthsrinivas@gmail.com">Ask something else by email</a></p>
+        <div class="tools" role="group" aria-label="Tools I work with"><span class="ic-tile"><img class="ic ic-24" src="assets/icons/python.svg" alt="Python" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24" src="assets/icons/pytorch.svg" alt="PyTorch" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24" src="assets/icons/hugging-face.svg" alt="Hugging Face" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24 ic-land" src="assets/icons/scikitlearn.svg" alt="scikit-learn" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24" src="assets/icons/fastapi.svg" alt="FastAPI" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24 ic-tall" src="assets/icons/mongodb.svg" alt="MongoDB" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24 ic-land" src="assets/icons/docker.svg" alt="Docker" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24" src="assets/icons/azure.svg" alt="Azure" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24 ic-ink" src="assets/icons/expo.svg" alt="Expo" width="24" height="24"></span><span class="ic-tile"><img class="ic ic-24 ic-tall ic-ink" src="assets/icons/ollama.svg" alt="Ollama" width="24" height="24"></span></div>
+      </div>
+      <div class="faq span-6 start-7">
+        <div class="faq__item"><h3>Does this AI engineer need a UK visa?</h3><p>No. I hold the Graduate Route visa from September 2026: two years of full-time work rights, with no cost or paperwork for the employer.</p></div>
+        <div class="faq__item"><h3>Where does this AI engineer work from?</h3><p>Anywhere, from now. I am based in London and work remote, hybrid or on site, and I can relocate.</p></div>
+        <div class="faq__item"><h3>Which tools do you use as an engineer?</h3><p>Python, PyTorch, Hugging Face, scikit-learn, FastAPI, MongoDB, Docker and Azure. Expo when a model needs a phone.</p></div>
+        <div class="faq__item"><h3>Can I see the CHONS API code?</h3><p>The repository is private because it is a client's product. I walk through the architecture on a call.</p></div>
+        <div class="faq__item"><h3>Which degrees does this AI engineer hold?</h3><p>MSc Data Science, King's College London, 2025 to 2026. B.Tech Computer Science with IoT, VIT Vellore, CGPA 8.35.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Open to AI engineering roles, anywhere</h2><p class="t-lead">Based in London. Remote, hybrid or on site.</p></div>
+        <a class="btn btn--primary" href="mailto:arvinthsrinivas@gmail.com">Email Arvinth<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Arvinth</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top">Arvinth</a>
+          <p class="footer__lede">AI engineer, working anywhere.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#work">Job agent</a></li><li><a href="#work">Sourashtra Voice</a></li><li><a href="#more">Smaller projects</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>CHONS</h3><ul><li><a href="#chons">The console</a></li><li><a href="#engine">The plan engine</a></li><li><a href="#coach">The coach's reply</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Research</h3><ul><li><a href="#research">Dissertation</a></li><li><a href="https://github.com/Arvinth16">GitHub</a></li><li><a href="https://www.linkedin.com/in/arvinthsrinivas">LinkedIn</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Questions</h3><ul><li><a href="#questions">Visa and start date</a></li><li><a href="mailto:arvinthsrinivas@gmail.com">Email</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Arvinth Srinivasasekar</span>
+        <div class="socials"></div>
+        <span class="t-small muted">Photograph: Jerzy Strzelecki, Wikimedia Commons, CC BY-SA 4.0, adapted. Logos are trademarks of their owners.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/objects/product-render/auto.js"></script>
+<script type="module" src="assets/scenes/scenes.js"></script>
+<script type="module" src="assets/hero3d.js"></script>
 </body>
 </html>
