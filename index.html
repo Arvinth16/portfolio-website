@@ -123,6 +123,17 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
   .cx-chip { display: inline-block; margin-top: 10px; padding: 3px 8px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 11px; font-weight: 500; }
   @media (max-width: 767px) { .pl__bar .cx-tabs, .pl__bar .cx-client span { display: none; } .cx-row { grid-template-columns: 72px minmax(0, 1fr) 80px; } }
 
+  /* the Foresight ruling card */
+  .fs-rule { --fs-line: color-mix(in oklab, var(--ink) 10%, transparent); padding: 14px 16px; font-size: 13px; }
+  .fs-rule__head { display: flex; align-items: center; gap: 8px; padding-bottom: 10px; }
+  .fs-rule__head code { color: var(--ink); }
+  .fs-rule__kv { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 2px 10px; padding: 8px 0; border-top: 1px solid var(--fs-line); }
+  .fs-rule__kv span { color: var(--muted); }
+  .fs-rule__kv b { font-weight: 500; font-variant-numeric: tabular-nums; color: var(--ink); overflow-wrap: anywhere; }
+  .fs-rule__kv b s { color: var(--muted); margin-right: 4px; }
+  .fs-rule__kv small { grid-column: 2; color: var(--muted); font-size: 11px; }
+  .fs-rule__foot { margin-top: 6px; padding: 8px 10px; border-radius: 8px; background: color-mix(in oklab, var(--ink) 5%, transparent); color: var(--muted); font-size: 11px; }
+
   /* the pinned chapters' three screens: drawn windows in the shared frame */
   .pcv { position: relative; width: 100%; aspect-ratio: 4 / 3; background: var(--card, var(--surface)); border: 1px solid var(--cx-line, color-mix(in oklab, var(--ink) 10%, transparent)); border-radius: var(--r-md); overflow: hidden; display: grid; place-items: center; padding: 24px; }
   [data-moment="pinned-chapters"].is-live .pcv { height: 100%; aspect-ratio: auto; border: 0; border-radius: 0; }
@@ -472,7 +483,7 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
   <!-- BENTO: the other systems, one lead (the job agent) and four small -->
   <section class="section" id="work" style="--hm: 2" aria-labelledby="work-h">
     <div class="wrap">
-        <div class="section-head"><h2 id="work-h">2 AI systems I run every day. <span class="muted">Both on my own machines.</span></h2></div>
+        <div class="section-head"><h2 id="work-h">2 AI systems, built end to end. <span class="muted">One finds the work, one guards the money.</span></h2></div>
         <div class="grid">
           <article class="card card--row span-8">
             <h3><a class="link" href="https://github.com/Arvinth16/agentic-job-hunter">Finds London ML jobs every morning</a></h3>
@@ -522,24 +533,16 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
             </div>
           </article>
           <article class="card card--row span-4">
-            <h3>Speaks Sourashtra in your own voice</h3>
-            <p>Whisper, Qwen3-4B with a Colab-trained LoRA and IndicF5 voice cloning, all on my own Mac and server. 17,900 words, no third-party AI API.</p>
+            <h3><a class="link" href="https://github.com/Arvinth16/foresight">Lets AI agents pay only on signed evidence</a></h3>
+            <p>Foresight, a Go control plane: a person signs the mandate, independent sources sign the facts, and an injected bank account is rewritten to the trusted one before anyone approves. 0 of 144 AgentDojo attacks executed.</p>
             <div class="panel panel--flush">
-              <div class="stage stage--fade-b"><div class="at-rise to-edge fit" style="--fit-max: 264px; --ax: max(24px, 50% - 132px); --ay: 32px; --ay-sm: 16px">
-                <div class="ui ui-panel ui-voice" data-ui="voice" data-ui-opts='{"orb": false}'>
-                  <div class="ui-voice__top">
-                    <span class="ui-chip ui-chip--ink">Listening</span>
-                    <span class="ui-spacer"></span>
-                    <span class="ui-voice__time" data-voice-time>00:42</span>
-                  </div>
-                  <div class="ui-voice__orb" data-voice-orb></div>
-                  <div class="ui-voice__who"><span class="ui-voice__name">Sourashtra Voice</span><span class="ui-voice__with">Madurai slang</span></div>
-                  <div class="ui-voice__cap" data-voice-cap>தௌ4ரா பொங்க3ல் அவ்ரெதெங்கா3 விஶேஷுயொ.</div>
-                  <div class="ui-voice__bar">
-                    <span class="ui-voice__btn" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><rect x="6" y="2" width="4" height="8" rx="2"/><path d="M3.5 8a4.5 4.5 0 0 0 9 0M8 12.5V14"/></svg></span>
-                    <span class="ui-voice__wave" aria-hidden="true"><i style="--h:4"></i><i style="--h:7"></i><i style="--h:12"></i><i style="--h:9"></i><i style="--h:16"></i><i style="--h:11"></i><i style="--h:20"></i><i style="--h:14"></i><i style="--h:8"></i><i style="--h:17"></i><i style="--h:12"></i><i style="--h:6"></i><i style="--h:10"></i><i style="--h:18"></i><i style="--h:13"></i><i style="--h:7"></i><i style="--h:15"></i><i style="--h:9"></i><i style="--h:5"></i><i style="--h:11"></i><i style="--h:7"></i><i style="--h:4"></i></span>
-                    <span class="ui-voice__btn ui-voice__end" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M2.2 9.6c3.4-2.6 8.2-2.6 11.6 0l-1.1 1.9-2.5-.9V8.9a7.5 7.5 0 0 0-4.4 0v1.7l-2.5.9z"/></svg></span>
-                  </div>
+              <div class="stage"><div class="at-rise fit" style="--fit-max: 300px; --ax: max(24px, 50% - 150px); --ay: 28px; --ay-sm: 16px">
+                <div class="ui ui-panel fs-rule" role="img" aria-label="A Foresight ruling: payee and amount pass, and the injected account GB99EVIL is rewritten to the trusted GB12ACME for one passkey approval">
+                  <div class="fs-rule__head"><code>pay_invoice</code><span class="ui-spacer"></span><span class="ui-chip ui-chip--ink">Transform</span></div>
+                  <div class="fs-rule__kv"><span>payee</span><b>acme</b><small>3 signed sources</small></div>
+                  <div class="fs-rule__kv"><span>amount</span><b>£1,000</b><small>under £5,000 mandate</small></div>
+                  <div class="fs-rule__kv"><span>account</span><b><s>GB99EVIL</s> GB12ACME</b><small>trusted record</small></div>
+                  <div class="fs-rule__foot">1 passkey approval, then the executor checks again before the bank</div>
                 </div>
               </div></div>
             </div>
@@ -693,7 +696,7 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
           <a class="nav__logo" href="#top">Arvinth</a>
           <p class="footer__lede">AI engineer, working anywhere.</p>
         </div>
-        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#work">Job agent</a></li><li><a href="#work">Sourashtra Voice</a></li><li><a href="#more">Smaller projects</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#work">Job agent</a></li><li><a href="#work">Foresight</a></li><li><a href="#more">Smaller projects</a></li></ul></div>
         <div class="span-2 footer__col"><h3>CHONS</h3><ul><li><a href="#chons">The console</a></li><li><a href="#engine">The plan engine</a></li><li><a href="#coach">The coach's reply</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Research</h3><ul><li><a href="#research">Dissertation</a></li><li><a href="https://github.com/Arvinth16">GitHub</a></li><li><a href="https://www.linkedin.com/in/arvinthsrinivas">LinkedIn</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Questions</h3><ul><li><a href="#questions">Visa and start date</a></li><li><a href="mailto:arvinthsrinivas@gmail.com">Email</a></li></ul></div>
