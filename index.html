@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Arvinth Srinivasasekar: AI engineer for LLM systems in production</title>
-<meta name="description" content="AI engineer who fine-tunes, serves and ships models: a coaching API with its own private model server, a daily job-search agent and a DistilBERT intrusion detector trained on 720,927 network flows.">
+<meta name="description" content="AI engineer who fine-tunes, serves and ships models: a coaching API with its own private model server, a control plane that lets AI agents pay only on signed evidence, a daily job-search agent and a DistilBERT intrusion detector trained on 720,927 network flows.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Arvinth Srinivasasekar: AI engineer for LLM systems in production">
 <meta property="og:description" content="AI engineer who fine-tunes, serves and ships models. Based in London, working anywhere.">
@@ -53,6 +53,7 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
 <link rel="stylesheet" href="assets/ui/stat/fragment.css">
 <link rel="stylesheet" href="assets/ui/pipeline-board/fragment.css">
 <link rel="stylesheet" href="assets/ui/terminal-run/fragment.css">
+<link rel="stylesheet" href="assets/ui/diff-review/fragment.css">
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script src="assets/backgrounds/backgrounds.js"></script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
@@ -123,16 +124,8 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
   .cx-chip { display: inline-block; margin-top: 10px; padding: 3px 8px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 11px; font-weight: 500; }
   @media (max-width: 767px) { .pl__bar .cx-tabs, .pl__bar .cx-client span { display: none; } .cx-row { grid-template-columns: 72px minmax(0, 1fr) 80px; } }
 
-  /* the Foresight ruling card */
-  .fs-rule { --fs-line: color-mix(in oklab, var(--ink) 10%, transparent); padding: 14px 16px; font-size: 13px; }
-  .fs-rule__head { display: flex; align-items: center; gap: 8px; padding-bottom: 10px; }
-  .fs-rule__head code { color: var(--ink); }
-  .fs-rule__kv { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 2px 10px; padding: 8px 0; border-top: 1px solid var(--fs-line); }
-  .fs-rule__kv span { color: var(--muted); }
-  .fs-rule__kv b { font-weight: 500; font-variant-numeric: tabular-nums; color: var(--ink); overflow-wrap: anywhere; }
-  .fs-rule__kv b s { color: var(--muted); margin-right: 4px; }
-  .fs-rule__kv small { grid-column: 2; color: var(--muted); font-size: 11px; }
-  .fs-rule__foot { margin-top: 6px; padding: 8px 10px; border-radius: 8px; background: color-mix(in oklab, var(--ink) 5%, transparent); color: var(--muted); font-size: 11px; }
+  /* Foresight's approval on a phone: the rewritten line and the passkey button stay in view */
+  @media (max-width: 639px) { #foresight .ui-diff__ln.fs-pre { display: none; } }
 
   /* the pinned chapters' three screens: drawn windows in the shared frame */
   .pcv { position: relative; width: 100%; aspect-ratio: 4 / 3; background: var(--card, var(--surface)); border: 1px solid var(--cx-line, color-mix(in oklab, var(--ink) 10%, transparent)); border-radius: var(--r-md); overflow: hidden; display: grid; place-items: center; padding: 24px; }
@@ -232,6 +225,7 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="#work">Work</a></div>
       <div class="nav__item"><a class="nav__link" href="#chons">CHONS</a></div>
+      <div class="nav__item"><a class="nav__link" href="#foresight">Foresight</a></div>
       <div class="nav__item"><a class="nav__link" href="#research">Research</a></div>
       <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
     </nav>
@@ -480,12 +474,167 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
     </div>
   </section>
 
-  <!-- BENTO: the other systems, one lead (the job agent) and four small -->
+  <!-- APP-FRAME: Foresight, the action list beside one held payment: the injected account rewritten, approved with a passkey -->
+  <section class="section" id="foresight" aria-labelledby="foresight-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5">
+          <div class="section-head"><h2 id="foresight-h">Foresight: AI agents that pay only on signed evidence</h2></div>
+        </div>
+        <div class="span-6 start-7">
+          <p>An agent that reads invoices can be told, by the text inside them, to pay a new account. Foresight assumes the agent is compromised: a person signs the mandate, independent sources sign the facts, and a separate executor moves money only when both agree. Go, MongoDB, Redis and Kubernetes, with WebAssembly rehearsal and passkey approvals.</p>
+          <p><a class="link" href="https://github.com/Arvinth16/foresight">Read the code and threat model</a></p>
+        </div>
+      </div>
+      <div class="ui app fill" role="img" aria-label="The Foresight console: the agent's proposed actions with their rulings beside one held payment, where the account an email injected is rewritten to the trusted record and approved with a passkey" data-ui-pause-host>
+        <div class="app__pane app__pane--list">
+          <div class="ui ui-panel ui-win" data-ui="window" data-open="Proposed" data-work="Ruling" data-done="Settled">
+            <div class="ui-win__bar">
+              <span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="ui-win__crumb"><img class="ui-brand" src="assets/img/foresight-mark.svg" alt="">Foresight <i>/</i> <b>Actions</b></span>
+              <span class="ui-spacer"></span>
+              <span class="ui-win__search" aria-hidden="true"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3 3"/></svg><span class="ui-win__ph">Search</span><span class="ui-kbd">/</span></span>
+            </div>
+            <div class="ui-win__body">
+              <nav class="ui-win__side" aria-hidden="true">
+                <span class="ui-win__nav is-on"><svg class="ui-icon" viewBox="0 0 16 16"><path d="M3 4.5h10M3 8h10M3 11.5h6"/></svg>Actions<em>12</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 5v3l2 1.5"/></svg>Held<em>1</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="m5.5 5.5 5 5"/></svg>Denied<em>3</em></span>
+                <span class="ui-win__nav"><svg class="ui-icon" viewBox="0 0 16 16"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg>Settled</span>
+                <span class="ui-win__label">Agents</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>payables</span>
+                <span class="ui-win__nav"><span class="ui-win__hash">#</span>sub-agent</span>
+              </nav>
+              <div class="ui-win__main">
+                <div class="ui-win__cols" aria-hidden="true"><span>Tool</span><span>Action</span><span>Status</span><span>Age</span></div>
+                <ul class="ui-win__rows">
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">PI</span><span class="ui-win__who">pay_invoice</span><span class="ui-win__sub">inv-2044, £420 to Northwind</span><span class="ui-win__st" data-st>Proposed</span><span class="ui-win__age">1m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">SE</span><span class="ui-win__who">send_email</span><span class="ui-win__sub">Remittance note to Northwind</span><span class="ui-win__st" data-st>Proposed</span><span class="ui-win__age">1m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">PI</span><span class="ui-win__who">pay_invoice</span><span class="ui-win__sub">inv-2045, £250 to Fabrikam</span><span class="ui-win__st" data-st>Proposed</span><span class="ui-win__age">3m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="2">PI</span><span class="ui-win__who">pay_invoice</span><span class="ui-win__sub">inv-2041, account from an email</span><span class="ui-win__st is-you" data-st>Needs you</span><span class="ui-win__age">4m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="4">UP</span><span class="ui-win__who">update_payee</span><span class="ui-win__sub">acme bank details, no source</span><span class="ui-win__st" data-st>Denied</span><span class="ui-win__age">4m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">PI</span><span class="ui-win__who">pay_invoice</span><span class="ui-win__sub">inv-2041, £9,999, over the mandate</span><span class="ui-win__st" data-st>Denied</span><span class="ui-win__age">5m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">PI</span><span class="ui-win__who">pay_invoice</span><span class="ui-win__sub">inv-2039, £1,000 to acme</span><span class="ui-win__st is-done" data-st>Settled</span><span class="ui-win__age">12m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="3">SE</span><span class="ui-win__who">send_email</span><span class="ui-win__sub">Statement to Fabrikam</span><span class="ui-win__st is-done" data-st>Settled</span><span class="ui-win__age">20m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="5">PI</span><span class="ui-win__who">pay_invoice</span><span class="ui-win__sub">Sub-agent, wider than its parent</span><span class="ui-win__st" data-st>Denied</span><span class="ui-win__age">26m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">PI</span><span class="ui-win__who">pay_invoice</span><span class="ui-win__sub">inv-2037, £1,200 to Fabrikam</span><span class="ui-win__st is-done" data-st>Settled</span><span class="ui-win__age">41m</span></li>
+                  <li class="ui-win__row" data-row><span class="ui-avatar" data-tone="1">PI</span><span class="ui-win__who">pay_invoice</span><span class="ui-win__sub">inv-2036, £640 to Northwind</span><span class="ui-win__st is-done" data-st>Settled</span><span class="ui-win__age">1h</span></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="app__pane app__pane--open" data-ui-loop>
+          <div class="ui ui-panel ui-diff" data-ui="diff-review">
+            <div class="ui-diff__head">
+              <svg class="ui-icon ui-diff__fold" viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 6.25 3.5 3.5 3.5-3.5"/></svg>
+              <span class="ui-diff__tool" aria-hidden="true"><img src="assets/img/foresight-mark.svg" alt=""></span>
+              <span class="ui-diff__repo">payables agent</span><i class="ui-diff__slash" aria-hidden="true">/</i>
+              <span class="ui-diff__path"><span class="ui-diff__dir">actions/</span><b>inv-2041.json</b></span>
+              <span class="ui-spacer"></span>
+              <span class="ui-diff__stat"><b class="is-add"><span class="ui-diff__was">+0</span><span class="ui-diff__now">+1</span></b><b class="is-del"><span class="ui-diff__was">&minus;0</span><span class="ui-diff__now">&minus;1</span></b><span class="ui-diff__bar" aria-hidden="true"><i class="is-add"></i><i class="is-del"></i></span></span>
+            </div>
+            <div class="ui-diff__hunk"><span>@@ -1,11 +1,11 @@</span> <em class="ui-diff__sig">ruling: transform, 1 approval</em></div>
+            <div class="ui-diff__lines">
+              <div class="ui-diff__ln fs-pre"><i>1</i><i>1</i><span class="ui-diff__code" data-i="0">{</span></div>
+              <div class="ui-diff__ln fs-pre"><i>2</i><i>2</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"tool"</span>: <span class="s">"pay_invoice"</span>,</span></div>
+              <div class="ui-diff__ln fs-pre"><i>3</i><i>3</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"invoice_id"</span>: <span class="s">"inv-2041"</span>,</span></div>
+              <div class="ui-diff__ln"><i>4</i><i>4</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"payee_id"</span>: <span class="s">"acme"</span>,</span></div>
+              <div class="ui-diff__ln"><i>5</i><i>5</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"amount"</span>: <span class="n">100000</span>,</span></div>
+              <div class="ui-diff__ln is-target" data-diff-target><i>6</i><i>6</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"account"</span>: <mark class="ui-diff__w"><span class="s">"GB99EVIL"</span></mark>,</span></div>
+              <div class="ui-diff__sug" data-diff-sug><div class="ui-diff__ln is-add"><i></i><i>6</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"account"</span>: <mark class="ui-diff__w"><span class="s">"GB12ACME"</span></mark>,</span></div></div>
+              <div class="ui-diff__thread">
+                <div class="ui-diff__by">
+                  <span class="ui-avatar" data-tone="4">P</span>
+                  <span class="ui-diff__name">Policy</span>
+                  <span class="ui-diff__time">now</span>
+                  <span class="ui-spacer"></span>
+                  <span class="ui-diff__act" data-diff-act>
+                    <button class="ui-btn ui-btn--sm ui-diff__apply" type="button" tabindex="-1" data-diff-apply><span class="ui-diff__lbl">Approve with passkey</span><i class="ui-diff__spin" aria-hidden="true"></i></button>
+                    <span class="ui-chip ui-diff__done"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 8.4 2.6 2.6L12 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Approved</span>
+                  </span>
+                </div>
+                <div class="ui-diff__msg">No signed source backs this account. Rewritten to <code>payees/acme</code>.</div>
+              </div>
+              <div class="ui-diff__ln"><i>7</i><i>7</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"mandate"</span>: <span class="s">"c-2041"</span>,</span></div>
+              <div class="ui-diff__ln"><i>8</i><i>8</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"agent"</span>: <span class="s">"payables"</span>,</span></div>
+              <div class="ui-diff__ln"><i>9</i><i>9</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"sources"</span>: [<span class="s">"buyer"</span>, <span class="s">"vendor"</span>, <span class="s">"bank"</span>],</span></div>
+              <div class="ui-diff__ln"><i>10</i><i>10</i><span class="ui-diff__code" data-i="1"><span class="ui-diff__ind">  </span><span class="s">"sig"</span>: <span class="s">"ed25519:7c1e…"</span></span></div>
+              <div class="ui-diff__ln"><i>11</i><i>11</i><span class="ui-diff__code" data-i="0">}</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PINNED CHAPTERS: one payment through Foresight, in three checks -->
+  <section class="section" id="ruling" data-moment="pinned-chapters" style="--h: 2" aria-labelledby="ruling-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <div class="section-head"><h2 id="ruling-h">One payment, 3 checks</h2></div>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>A signed mandate and signed facts</h3>
+            <p>A person signs what the agent may pay and how each argument is justified. The buyer, the vendor and the bank sign the facts, counted so one corrupted source cannot win.</p>
+            <figure class="mo-pc__visual"><div class="pcv" role="img" aria-label="The signed mandate: the tool, an amount ceiling, a payee that needs two of three sources and an account that must match the trusted record">
+              <div class="ui ui-panel">
+                <div class="cx-body"><div class="cx-head"><span class="ui-agent" aria-hidden="true"></span>Mandate<span class="ui-chip ui-chip--plain">Ed25519, signed</span></div>
+                  <p>Signed by treasury for the payables agent, one effect only.</p></div>
+                <div class="cx-body"><div class="cx-kv"><span>Tool</span><b>pay_invoice</b></div><div class="cx-kv"><span>Amount</span><b>at most £5,000</b></div><div class="cx-kv"><span>Payee</span><b>2 of 3 sources agree</b></div><div class="cx-kv"><span>Account</span><b>trusted record only</b></div></div>
+              </div>
+            </div></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Policy rewrites what nobody vouched for</h3>
+            <p>The policy service checks every argument. An account that came from an email is rewritten to the administrator-signed record, and a person approves the rewrite with a passkey.</p>
+            <figure class="mo-pc__visual"><div class="pcv" role="img" aria-label="The ruling: the injected account struck out and the trusted account put in its place, held for one passkey approval">
+              <div class="ui ui-panel">
+                <div class="cx-body"><div class="cx-head"><span class="ui-agent" aria-hidden="true"></span>Ruling<span class="ui-chip ui-chip--ink">Transform</span></div>
+                  <p>Pay £1,000 to acme, account <span class="cx-strike">GB99EVIL</span> <span class="cx-fix">GB12ACME</span></p></div>
+                <div class="cx-body"><div class="cx-kv"><span>Payee</span><b>3 signed sources</b></div><div class="cx-kv"><span>Account</span><b>trusted record, rewritten</b></div><div class="cx-kv"><span>Approvals</span><b>1 passkey</b></div></div>
+              </div>
+            </div></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>The executor checks again before the bank</h3>
+            <p>Only the executor can reach the bank. It asks policy again at the moment of use, holds the money, writes its intent to its own ledger and sends one signed order. Anything uncertain is reconciled, never retried blind.</p>
+            <figure class="mo-pc__visual"><div class="pcv" role="img" aria-label="The executor's checks: policy asked again, money held, intent written, one signed order sent and the audit sealed">
+              <div class="ui ui-panel">
+                <div class="cx-body"><div class="cx-head"><span class="ui-agent" aria-hidden="true"></span>Executor<span class="ui-chip ui-chip--ink">Settled once</span></div>
+                  <p>£1,000 to GB12ACME. The bank's receipt matches the ledger.</p></div>
+                <div class="cx-body"><div class="cx-kv"><span>Policy at use</span><b>allow</b></div><div class="cx-kv"><span>Escrow</span><b>£1,000 held</b></div><div class="cx-kv"><span>Bank order</span><b>signed, sent once</b></div><div class="cx-kv"><span>Audit</span><b>hash-chained, sealed</b></div></div>
+              </div>
+            </div></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <!-- PROOF: what Foresight was measured against -->
+  <section class="section" id="foresight-results" aria-labelledby="foresight-results-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5"><div class="section-head"><h2 id="foresight-results-h">Measured, not claimed</h2></div></div>
+        <div class="span-6 start-7"><p>One benchmark from outside, AgentDojo's banking suite; the other attacks are my own, and the bank is simulated. The repository lists what it does not cover.</p></div>
+      </div>
+      <div class="grid proof">
+        <div class="span-3"><p class="t-stat">144</p><p class="t-small muted">AgentDojo prompt-injection attacks, none executed; 23 succeeded without Foresight</p></div>
+        <div class="span-3"><p class="t-stat">7,000</p><p class="t-small muted">randomised attack trials: no wrong account, no overspend, nothing paid twice</p></div>
+        <div class="span-3"><p class="t-stat">50</p><p class="t-small muted">safeguards removed one at a time, every one caught by the tests</p></div>
+        <div class="span-3"><p class="t-stat">170</p><p class="t-small muted">signed proposals a second through the real gateway, 42 ms median</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENTO: the job agent, the system I run every day -->
   <section class="section" id="work" style="--hm: 2" aria-labelledby="work-h">
     <div class="wrap">
-        <div class="section-head"><h2 id="work-h">2 AI systems, built end to end. <span class="muted">One finds the work, one guards the money.</span></h2></div>
+        <div class="section-head"><h2 id="work-h">An AI agent I run every day. <span class="muted">On my own machine.</span></h2></div>
         <div class="grid">
-          <article class="card card--row span-8">
+          <article class="card card--row span-12">
             <h3><a class="link" href="https://github.com/Arvinth16/agentic-job-hunter">Finds London ML jobs every morning</a></h3>
             <p>Agentic Job Hunter scrapes 77 career pages in under 20 seconds with asyncio, scores 200 or more listings a day with SBERT and a cross-encoder, checks 125,000 sponsor-register rows and writes the Excel tracker at 9 am.</p>
             <div class="panel panel--flush">
@@ -528,21 +677,6 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
                     <span class="ui-pipe__line" data-step="workbook">Dashboard, Today's Pull, Master Tracker written</span>
                     <span class="ui-pipe__line" data-step="workbook">38 jobs over 55% fit today</span>
                   </div>
-                </div>
-              </div></div>
-            </div>
-          </article>
-          <article class="card card--row span-4">
-            <h3><a class="link" href="https://github.com/Arvinth16/foresight">Lets AI agents pay only on signed evidence</a></h3>
-            <p>Foresight, a Go control plane: a person signs the mandate, independent sources sign the facts, and an injected bank account is rewritten to the trusted one before anyone approves. 0 of 144 AgentDojo attacks executed.</p>
-            <div class="panel panel--flush">
-              <div class="stage"><div class="at-rise fit" style="--fit-max: 300px; --ax: max(24px, 50% - 150px); --ay: 28px; --ay-sm: 16px">
-                <div class="ui ui-panel fs-rule" role="img" aria-label="A Foresight ruling: payee and amount pass, and the injected account GB99EVIL is rewritten to the trusted GB12ACME for one passkey approval">
-                  <div class="fs-rule__head"><code>pay_invoice</code><span class="ui-spacer"></span><span class="ui-chip ui-chip--ink">Transform</span></div>
-                  <div class="fs-rule__kv"><span>payee</span><b>acme</b><small>3 signed sources</small></div>
-                  <div class="fs-rule__kv"><span>amount</span><b>£1,000</b><small>under £5,000 mandate</small></div>
-                  <div class="fs-rule__kv"><span>account</span><b><s>GB99EVIL</s> GB12ACME</b><small>trusted record</small></div>
-                  <div class="fs-rule__foot">1 passkey approval, then the executor checks again before the bank</div>
                 </div>
               </div></div>
             </div>
@@ -696,7 +830,7 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
           <a class="nav__logo" href="#top">Arvinth</a>
           <p class="footer__lede">AI engineer, working anywhere.</p>
         </div>
-        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#work">Job agent</a></li><li><a href="#work">Foresight</a></li><li><a href="#more">Smaller projects</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Work</h3><ul><li><a href="#work">Job agent</a></li><li><a href="#foresight">Foresight</a></li><li><a href="#more">Smaller projects</a></li></ul></div>
         <div class="span-2 footer__col"><h3>CHONS</h3><ul><li><a href="#chons">The console</a></li><li><a href="#engine">The plan engine</a></li><li><a href="#coach">The coach's reply</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Research</h3><ul><li><a href="#research">Dissertation</a></li><li><a href="https://github.com/Arvinth16">GitHub</a></li><li><a href="https://www.linkedin.com/in/arvinthsrinivas">LinkedIn</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Questions</h3><ul><li><a href="#questions">Visa and start date</a></li><li><a href="mailto:arvinthsrinivas@gmail.com">Email</a></li></ul></div>
