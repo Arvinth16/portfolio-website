@@ -482,7 +482,8 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
           <div class="section-head"><h2 id="foresight-h">Foresight: AI agents that pay only on signed evidence</h2></div>
         </div>
         <div class="span-6 start-7">
-          <p>An agent that reads invoices can be told, by the text inside them, to pay a new account. Foresight assumes the agent is compromised: a person signs the mandate, independent sources sign the facts, and a separate executor moves money only when both agree. Go, MongoDB, Redis and Kubernetes, with WebAssembly rehearsal and passkey approvals.</p>
+          <p>An agent that reads invoices can be told, by the text inside them, to pay a new account. Foresight assumes the agent is compromised: a person signs the mandate, independent sources sign the facts, and a separate executor moves money only when both agree. It plugs into an existing agent over MCP, with OAuth token exchange naming which agent acted for whom.</p>
+          <p>Go, MongoDB, PostgreSQL, Kafka, Redis, Vault and Kubernetes, with WebAssembly rehearsal, passkey approvals, OpenTelemetry tracing and a commit protocol model-checked in TLA+.</p>
           <p><a class="link" href="https://github.com/Arvinth16/foresight">Read the code and threat model</a></p>
         </div>
       </div>
@@ -598,12 +599,12 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
           </li>
           <li class="mo-pc__step">
             <h3>The executor checks again before the bank</h3>
-            <p>Only the executor can reach the bank. It asks policy again at the moment of use, holds the money, writes its intent to its own ledger and sends one signed order. Anything uncertain is reconciled, never retried blind.</p>
+            <p>Only the executor can reach the bank. It asks policy again at the moment of use, holds the money, writes its intent to its own ledger and sends one signed order with a key that never leaves Vault. Each movement then reaches an append-only PostgreSQL ledger through Kafka. Anything uncertain is reconciled, never retried blind.</p>
             <figure class="mo-pc__visual"><div class="pcv" role="img" aria-label="The executor's checks: policy asked again, money held, intent written, one signed order sent and the audit sealed">
               <div class="ui ui-panel">
                 <div class="cx-body"><div class="cx-head"><span class="ui-agent" aria-hidden="true"></span>Executor<span class="ui-chip ui-chip--ink">Settled once</span></div>
                   <p>£1,000 to GB12ACME. The bank's receipt matches the ledger.</p></div>
-                <div class="cx-body"><div class="cx-kv"><span>Policy at use</span><b>allow</b></div><div class="cx-kv"><span>Escrow</span><b>£1,000 held</b></div><div class="cx-kv"><span>Bank order</span><b>signed, sent once</b></div><div class="cx-kv"><span>Audit</span><b>hash-chained, sealed</b></div></div>
+                <div class="cx-body"><div class="cx-kv"><span>Policy at use</span><b>allow</b></div><div class="cx-kv"><span>Escrow</span><b>£1,000 held</b></div><div class="cx-kv"><span>Bank order</span><b>signed, sent once</b></div><div class="cx-kv"><span>Ledger</span><b>double-entry, reconciled</b></div><div class="cx-kv"><span>Audit</span><b>hash-chained, sealed</b></div></div>
               </div>
             </div></figure>
           </li>
@@ -618,13 +619,15 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
     <div class="wrap">
       <div class="grid grid--top">
         <div class="span-5"><div class="section-head"><h2 id="foresight-results-h">Measured, not claimed</h2></div></div>
-        <div class="span-6 start-7"><p>One benchmark from outside, AgentDojo's banking suite; the other attacks are my own, and the bank is simulated. The repository lists what it does not cover.</p></div>
+        <div class="span-6 start-7"><p>One benchmark from outside, AgentDojo, across all four of its suites; the other attacks are my own, and the bank is simulated. Every push reruns the evaluation gate and the TLA+ check. The repository lists what it does not cover.</p></div>
       </div>
       <div class="grid proof">
-        <div class="span-3"><p class="t-stat">144</p><p class="t-small muted">AgentDojo prompt-injection attacks, none executed; 23 succeeded without Foresight</p></div>
-        <div class="span-3"><p class="t-stat">7,000</p><p class="t-small muted">randomised attack trials: no wrong account, no overspend, nothing paid twice</p></div>
-        <div class="span-3"><p class="t-stat">50</p><p class="t-small muted">safeguards removed one at a time, every one caught by the tests</p></div>
-        <div class="span-3"><p class="t-stat">170</p><p class="t-small muted">signed proposals a second through the real gateway, 42 ms median</p></div>
+        <div class="span-4"><p class="t-stat">144</p><p class="t-small muted">AgentDojo banking attacks against a live qwen3:8b agent, none executed; 23 succeeded without Foresight</p></div>
+        <div class="span-4"><p class="t-stat">949</p><p class="t-small muted">injection attacks replayed across workspace, Slack, travel and banking, none executed</p></div>
+        <div class="span-4"><p class="t-stat">3,000</p><p class="t-small muted">randomised attack trials on the final code: no wrong account, no overspend, nothing paid twice</p></div>
+        <div class="span-4"><p class="t-stat">57</p><p class="t-small muted">safeguards removed one at a time, every one caught by the tests</p></div>
+        <div class="span-4"><p class="t-stat">14,893</p><p class="t-small muted">states of the commit protocol checked in TLA+, after it found a race that the fix now closes</p></div>
+        <div class="span-4"><p class="t-stat">150</p><p class="t-small muted">signed proposals a second with every key in Vault, 51 ms median, ledger matching to the penny</p></div>
       </div>
     </div>
   </section>
