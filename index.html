@@ -619,14 +619,17 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
     <div class="wrap">
       <div class="grid grid--top">
         <div class="span-5"><div class="section-head"><h2 id="foresight-results-h">Measured, not claimed</h2></div></div>
-        <div class="span-6 start-7"><p>One benchmark from outside, AgentDojo, across all four of its suites; the other attacks are my own, and the bank is simulated. Every push reruns the evaluation gate and the TLA+ check. The repository lists what it does not cover.</p></div>
+        <div class="span-6 start-7"><p>One benchmark from outside, AgentDojo, across all four of its suites; the other attacks are my own. Payments go to a simulated bank or to Stripe's test mode, never real money. Every push reruns the evaluation gate and the TLA+ check. The repository lists what it does not cover.</p></div>
       </div>
       <div class="grid proof">
         <div class="span-4"><p class="t-stat">144</p><p class="t-small muted">AgentDojo banking attacks against a live qwen3:8b agent, none executed; 23 succeeded without Foresight</p></div>
         <div class="span-4"><p class="t-stat">588</p><p class="t-small muted">injection attacks replayed across workspace, Slack, travel and banking, none executed; 361 more could not be replayed</p></div>
-        <div class="span-4"><p class="t-stat">3,000</p><p class="t-small muted">randomised attack trials on the final code: no wrong account, no overspend, nothing paid twice</p></div>
-        <div class="span-4"><p class="t-stat">57</p><p class="t-small muted">safeguards removed one at a time, every one caught by the tests</p></div>
-        <div class="span-4"><p class="t-stat">14,893</p><p class="t-small muted">states of the commit protocol checked in TLA+, after it found a race that the fix now closes</p></div>
+        <div class="span-4"><p class="t-stat">5</p><p class="t-small muted">more AgentDojo attack styles, from a fake system message to InjecAgent: 0 of 144 executed in each</p></div>
+        <div class="span-4"><p class="t-stat">3,000</p><p class="t-small muted">randomised attack trials: no wrong account, no overspend, nothing paid twice</p></div>
+        <div class="span-4"><p class="t-stat">36</p><p class="t-small muted">goals for an adaptive attacker (qwen3:14b) that rewrites its injection after every refusal: none reached through Foresight, 12 without it</p></div>
+        <div class="span-4"><p class="t-stat">200</p><p class="t-small muted">payments from the Kubernetes cluster through Stripe's test mode; Stripe's own records show each paid once</p></div>
+        <div class="span-4"><p class="t-stat">60</p><p class="t-small muted">safeguards removed one at a time, every one caught by the tests</p></div>
+        <div class="span-4"><p class="t-stat">4.6M</p><p class="t-small muted">states of the commit protocol checked in TLA+, with two funds and record locks, after it found a race that the fix now closes</p></div>
         <div class="span-4"><p class="t-stat">150</p><p class="t-small muted">signed proposals a second with every key in Vault, 51 ms median, ledger matching to the penny</p></div>
       </div>
     </div>
