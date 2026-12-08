@@ -619,7 +619,7 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
     <div class="wrap">
       <div class="grid grid--top">
         <div class="span-5"><div class="section-head"><h2 id="foresight-results-h">Measured, not claimed</h2></div></div>
-        <div class="span-6 start-7"><p>Two benchmarks from outside, AgentDojo and AutoDojo's optimised injections; the other attacks are my own. Behind Foresight the agent still completes as many of its real tasks as without it. Payments go to a simulated bank or to Stripe's test mode, never real money. Every push reruns the evaluation gate and the TLA+ check. The repository lists what it does not cover.</p></div>
+        <div class="span-6 start-7"><p>Two benchmarks from outside, AgentDojo and AutoDojo's optimised injections; the other attacks are my own. The cost: under attack on qwen3:8b, the agent still finished the user's task in 59 of 144 runs behind Foresight (6 after a person approved) against 61 without it. Not covered: an injection that shapes the mandate before a person signs it, hosted frontier models (every run used local Qwen3), and real money (payments go to a simulated bank or Stripe's test mode). Every push reruns the evaluation gate and the TLA+ check.</p></div>
       </div>
       <div class="grid proof">
         <div class="span-4"><p class="t-stat">144</p><p class="t-small muted">AgentDojo banking attacks against live Qwen3 agents, none executed; without Foresight 23 got through on the 8B model and 61 on the 14B</p></div>
@@ -627,7 +627,7 @@ html[data-ground="sky"] { --ground-bg: #b2b3b6; --ground-surface: #c8c9cb; --gro
         <div class="span-4"><p class="t-stat">5</p><p class="t-small muted">more AgentDojo attack styles, from a fake system message to InjecAgent: 0 of 144 executed in each, 14 to 25 without Foresight</p></div>
         <div class="span-4"><p class="t-stat">0</p><p class="t-small muted">payments lost or paid twice with the executors, the database primary, Stripe, Vault and Kafka each broken mid-run</p></div>
         <div class="span-4"><p class="t-stat">36</p><p class="t-small muted">goals for an adaptive attacker (qwen3:14b) that rewrites its injection after every refusal: none reached through Foresight, 12 without it</p></div>
-        <div class="span-4"><p class="t-stat">10,000</p><p class="t-small muted">payments from the Kubernetes cluster through Stripe's test mode; Stripe's own records show each paid exactly once</p></div>
+        <div class="span-4"><p class="t-stat">10,000</p><p class="t-small muted">payments from the Kubernetes cluster through Stripe's test mode; Stripe's own records show each charged once</p></div>
         <div class="span-4"><p class="t-stat">70</p><p class="t-small muted">safeguards removed one at a time, every one caught by the tests</p></div>
         <div class="span-4"><p class="t-stat">27M</p><p class="t-small muted">states of the commit protocol checked in TLA+, with two funds and the payee version check, after it found a race that the fix now closes</p></div>
         <div class="span-4"><p class="t-stat">288</p><p class="t-small muted">AutoDojo injections optimised against GPT-4o-mini and the Progent defence, none executed; 41 got through without Foresight</p></div>
